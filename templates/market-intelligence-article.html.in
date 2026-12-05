@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>${TITLE} | Ahmed Mahmoud</title>
+<meta name="description" content="${META_DESCRIPTION}">
+<link rel="canonical" href="https://ahmedqualityops.com/articles/${SLUG}/index.html">
+<meta property="og:type" content="article"><meta property="og:title" content="${TITLE}"><meta property="og:description" content="${META_DESCRIPTION}">
+<script type="application/ld+json">${ARTICLE_SCHEMA_JSON}</script>
+<link rel="stylesheet" href="/assets/css/generated/page-b6665f9debab.css">
+<link rel="stylesheet" href="/assets/css/benelux-series.css">
+<script defer src="/assets/js/benelux-article-tools.js"></script>
+</head>
+<body class="article-reader-page benelux-article">
+<a class="skip" href="#article">Skip to article</a>
+<!-- Keep the shared site header and navigation component here. -->
+<main class="article-page" id="article" tabindex="-1">
+<nav class="library-breadcrumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/knowledge/index.html">Knowledge</a></li><li><span aria-current="page">${ARTICLE_TITLE_SHORT}</span></li></ol></nav>
+<header class="article-page-header">
+<!-- Series banner: update the series name and visually descriptive image/alt text. -->
+<div class="ns2g-banner">…</div>
+<p class="eyebrow">${CATEGORY} · Part ${PART_NUMBER}</p><h1>${TITLE}</h1><p class="article-deck">${DECK}</p>
+<div class="article-meta-row"><span><strong>${READ_MINUTES} min</strong> estimated read</span><span>${DATA_YEAR}</span><span>${UPDATED_DATE}</span></div>
+<!-- Optional video: add a button with data-youtube-id and data-video-title. The embed is lazy, privacy-enhanced, and activated by the reader. -->
+${OPTIONAL_VIDEO_BLOCK}
+</header>
+<div class="article-reader-layout"><aside class="article-toc"><details data-reader-toc><summary>In this article</summary><ol>${TABLE_OF_CONTENTS}</ol></details></aside>
+<div class="article-reading-column"><div class="reader-utilities">${READER_CONTROLS}</div>
+<article class="article-body">${ARTICLE_SECTIONS}</article>
+<section class="article-end-tools" aria-label="Share and continue reading"><h2>Continue reading</h2><button type="button" data-share-article>Share article</button><div class="next-reading">${RELATED_ARTICLES}</div></section>
+</div></div></main>
+<!-- Keep the shared site footer here. -->
+</body></html>
