@@ -5,8 +5,9 @@
 <title>${TITLE} | Ahmed Mahmoud</title>
 <meta name="description" content="${META_DESCRIPTION}">
 <link rel="canonical" href="https://ahmedqualityops.com/articles/${SLUG}/index.html">
+<meta name="robots" content="${ROBOTS_DIRECTIVE}">
 <meta property="og:type" content="article"><meta property="og:title" content="${TITLE}"><meta property="og:description" content="${META_DESCRIPTION}">
-<script type="application/ld+json">${ARTICLE_SCHEMA_JSON}</script>${styles}<link rel="stylesheet" href="/assets/css/benelux-series.css">${scripts}<script defer src="/assets/js/benelux-article-tools.js"></script>
+<script type="application/ld+json">${ARTICLE_SCHEMA_JSON}</script>${styles}<link rel="stylesheet" href="/assets/css/benelux-series.css?v=20261205-benelux1">${scripts}<script defer src="/assets/js/benelux-article-tools.js"></script>
 </head>
 <body class="article-reader-page benelux-article">
 <a class="skip" href="#article">Skip to article</a>
