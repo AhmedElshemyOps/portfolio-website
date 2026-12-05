@@ -1,34 +1,75 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>${TITLE} | Ahmed Mahmoud</title>
 <meta name="description" content="${META_DESCRIPTION}">
-<link rel="canonical" href="https://ahmedqualityops.com/articles/${SLUG}/index.html">
+<meta name="author" content="Ahmed Mahmoud">
 <meta name="robots" content="${ROBOTS_DIRECTIVE}">
-<meta property="og:type" content="article"><meta property="og:title" content="${TITLE}"><meta property="og:description" content="${META_DESCRIPTION}">
-<script type="application/ld+json">${ARTICLE_SCHEMA_JSON}</script>${styles}<link rel="stylesheet" href="/assets/css/benelux-series.css?v=20261205-benelux1">${scripts}<script defer src="/assets/js/benelux-article-tools.js"></script>
+<link rel="canonical" href="https://ahmedqualityops.com/articles/${SLUG}/index.html">
+<link rel="icon" href="/assets/brand/favicon-32.png" type="image/png">
+<meta name="theme-color" content="#193b32">
+<meta property="og:type" content="article">
+<meta property="og:title" content="${TITLE}">
+<meta property="og:description" content="${META_DESCRIPTION}">
+<meta property="og:url" content="https://ahmedqualityops.com/articles/${SLUG}/index.html">
+<meta property="og:image" content="https://ahmedqualityops.com/assets/social/portfolio-home.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="${TITLE}">
+<meta name="twitter:description" content="${META_DESCRIPTION}">
+<meta name="twitter:image" content="https://ahmedqualityops.com/assets/social/portfolio-home.png">
+<script type="application/ld+json">${ARTICLE_SCHEMA_JSON}</script>
+<link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="/assets/css/profile-polish.css">
+<link rel="stylesheet" href="/assets/css/benelux-series.css?v=20261205-portfolio-v2">
+${styles}
+<script defer src="/assets/js/benelux-article-tools.js"></script>
+<script defer src="/assets/js/site-navigation.js"></script>
+${scripts}
 </head>
-<body class="article-reader-page benelux-article">
+<body id="page-top" class="portfolio-page calm-site benelux-article">
 <a class="skip" href="#article">Skip to article</a>
-<!-- Keep the shared site header and navigation component here. -->
+<header>
+<a class="brand" href="/#home"><b class="mark">am<span>.</span></b> Ahmed Mahmoud</a>
+<nav aria-label="Main navigation">
+<a href="/#home">Home</a>
+<a href="/#about">Experience</a>
+<a href="/profile/index.html">Profile</a>
+<a href="/knowledge/index.html" aria-current="page">Knowledge</a>
+<a href="/documents/Ahmed-Mahmoud-CV.pdf">CV</a>
+<a href="mailto:ahmed.mahmoud.nl.work@gmail.com">Contact</a>
+</nav>
+</header>
 <main class="article-page" id="article" tabindex="-1">
 <nav class="library-breadcrumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/knowledge/index.html">Knowledge</a></li><li><span aria-current="page">${ARTICLE_TITLE_SHORT}</span></li></ol></nav>
 <header class="article-page-header">
-<!-- Series banner: update the series name and visually descriptive image/alt text. -->
 <div class="ns2g-banner" role="img" aria-label="${BANNER_ALT}">
-  <div class="ns2g-banner-copy"><span class="banner-kicker">${SERIES_LABEL}</span><strong>${SERIES_NAME}</strong><span>${SERIES_SUBTITLE}</span></div>
-  <div class="ns2g-banner-map" aria-hidden="true"><span class="map-label label-north">NORTH SEA</span><span class="map-label label-gulf">GULF</span><span class="map-city city-benelux">BENELUX</span><span class="map-city city-muscat">MUSCAT</span><span class="map-city city-gulf">GULF MARKETS</span><svg viewBox="0 0 720 260" preserveAspectRatio="xMidYMid meet"><path d="M75 64 C218 24 288 116 376 113 S512 58 635 83"/><path d="M75 64 C214 106 278 218 402 193 S532 100 635 83"/><circle cx="75" cy="64" r="10"/><circle cx="635" cy="83" r="10"/><circle cx="402" cy="193" r="6"/></svg></div>
+<div class="ns2g-banner-copy"><span class="banner-kicker">${SERIES_LABEL}</span><strong>${SERIES_NAME}</strong><span>${SERIES_SUBTITLE}</span></div>
+<div class="ns2g-banner-map" aria-hidden="true"><span class="map-label label-north">NORTH SEA</span><span class="map-label label-gulf">GULF</span><span class="map-city city-benelux">BENELUX</span><span class="map-city city-muscat">MUSCAT</span><span class="map-city city-gulf">GULF MARKETS</span><svg viewBox="0 0 720 260" preserveAspectRatio="xMidYMid meet"><path d="M75 64 C218 24 288 116 376 113 S512 58 635 83"/><path d="M75 64 C214 106 278 218 402 193 S532 100 635 83"/><circle cx="75" cy="64" r="10"/><circle cx="635" cy="83" r="10"/><circle cx="402" cy="193" r="6"/></svg></div>
 </div>
-<p class="eyebrow">${CATEGORY} · Part ${PART_NUMBER}</p><h1>${TITLE}</h1><p class="article-deck">${DECK}</p>
+<p class="eyebrow">${CATEGORY} · Part ${PART_NUMBER}</p>
+<h1>${TITLE}</h1>
+<p class="article-deck">${DECK}</p>
 <div class="article-meta-row"><span><strong>${READ_MINUTES} min</strong> estimated read</span><span>${DATA_YEAR}</span><span>${UPDATED_DATE}</span></div>
-<!-- Optional video: include this section when a relevant YouTube briefing is ready. The privacy-enhanced player loads only after the reader activates it. -->
 ${OPTIONAL_VIDEO_BLOCK}
 </header>
-<div class="article-reader-layout"><aside class="article-toc"><details data-reader-toc><summary>In this article</summary><ol>${TABLE_OF_CONTENTS}</ol></details></aside>
-<div class="article-reading-column"><div class="reader-utilities">${READER_CONTROLS}</div>
+<div class="article-reader-layout">
+<aside class="article-toc"><details data-reader-toc><summary>In this article</summary><ol>${TABLE_OF_CONTENTS}</ol></details></aside>
+<div class="article-reading-column">
+<div class="reader-utilities">${READER_CONTROLS}</div>
 <article class="article-body">${ARTICLE_SECTIONS}</article>
-<section class="article-end-tools" aria-label="Share and continue reading"><h2>Continue reading</h2><button type="button" data-share-article>Share article</button><div class="next-reading">${RELATED_ARTICLES}</div></section>
-</div></div></main>
-<!-- Keep the shared site footer here. -->
-</body></html>
+<section class="article-end-tools" aria-label="Share and continue reading"><h2>Continue reading</h2><p>Explore the next useful article in this series.</p><div class="share-actions"><button type="button" data-share-article>Share article</button></div><div class="next-reading">${RELATED_ARTICLES}</div></section>
+</div>
+</div>
+</main>
+<footer class="directory" id="site-footer">
+<div class="footinner">
+<div class="footbrand"><a class="brand" href="/#home"><b class="mark">am<span>.</span></b> Ahmed Mahmoud</a><p>Sales Manager · Benelux Markets<br>Miracle Oman · The Hague</p><a class="siteaddress" href="https://ahmedqualityops.com/">ahmedqualityops.com</a></div>
+<section><h2>Portfolio</h2><a href="/#about">Career experience</a><a href="/profile/index.html">Professional profile</a><a href="/knowledge/index.html">Knowledge articles</a><a href="/documents/Ahmed-Mahmoud-CV.pdf">Download CV</a></section>
+<section><h2>Contact</h2><a href="https://www.linkedin.com/in/ahmed-mahmoud-tourism/">LinkedIn</a><a href="https://wa.me/31628895967">WhatsApp</a><a href="mailto:ahmed.mahmoud.nl.work@gmail.com">Email Ahmed</a></section>
+</div>
+<div class="footlegal"><span>© 2026 Ahmed Mahmoud</span><a href="/privacy/index.html">Privacy</a><a href="#page-top">Back to top ↑</a></div>
+</footer>
+</body>
+</html>
