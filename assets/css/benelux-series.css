@@ -15,7 +15,7 @@
 .benelux-article .library-breadcrumbs ol{display:flex;flex-wrap:wrap;gap:.55rem;list-style:none;padding:0;margin:0}
 .benelux-article .library-breadcrumbs li+li:before{content:"/";margin-right:.55rem;color:#99a79b}
 .benelux-article .library-breadcrumbs a,.benelux-article .back-knowledge{text-decoration:underline;text-underline-offset:3px}
-.article-page-header{padding:clamp(20px,3vw,42px);border:1px solid var(--series-line);border-top:4px solid #315b49;border-radius:18px;background:linear-gradient(118deg,#e9efe7 0%,#fbfcf8 76%);margin-bottom:2rem}
+.article-page-header{display:block;width:auto;min-height:0;border-bottom:1px solid var(--series-line);padding:clamp(20px,3vw,42px);border:1px solid var(--series-line);border-top:4px solid #315b49;border-radius:18px;background:linear-gradient(118deg,#e9efe7 0%,#fbfcf8 76%);margin-bottom:2rem}
 .ns2g-banner{min-height:290px;display:grid;grid-template-columns:1fr .95fr;overflow:hidden;border-radius:16px;background:#193b32;color:#fff;position:relative;margin:0 0 2rem;isolation:isolate}
 .ns2g-banner-copy{align-self:center;z-index:1;padding:clamp(1.5rem,5vw,4.4rem);display:flex;flex-direction:column;gap:.8rem}
 .banner-kicker,.map-label,.map-city{font:700 .7rem/1.3 "Courier New",monospace;letter-spacing:.13em}
@@ -107,6 +107,7 @@
 .video-briefing [data-youtube-id]{width:100%;min-height:180px;border:0;border-radius:8px;background:linear-gradient(135deg,#193b32,#315c4d);color:#fff;font-family:inherit;font-size:1rem;font-weight:700;line-height:1.35;cursor:pointer}
 .video-briefing [data-youtube-id]::before{content:"▶";display:inline-grid;place-items:center;width:3rem;height:3rem;margin-right:.65rem;border:1px solid #fff9;border-radius:50%;font-size:1.1rem}
 .video-briefing iframe{display:block;width:100%;aspect-ratio:16/9;border:0;border-radius:8px}
+.discovery-page>header.discovery-hero{display:block;width:auto;min-height:0;margin:0 0 1.5rem;padding:clamp(24px,4vw,48px);border:1px solid #c7d1c8;border-top:4px solid #315b49;border-radius:16px;background:linear-gradient(118deg,#e9efe7 0%,#fbfcf8 76%);color:#193b32}.discovery-page>header.discovery-hero .eyebrow{color:#456654}.discovery-page>header.discovery-hero h1{max-width:16ch;color:#193b32}.discovery-page>header.discovery-hero p{max-width:72ch;color:#53635d}
 .knowledge-series-spotlight{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(230px,.8fr);gap:clamp(1.3rem,4vw,3rem);align-items:center;margin:1.5rem auto 2rem;width:min(100% - 2rem,1180px);padding:clamp(1.35rem,4vw,3rem);border-radius:16px;background:#193b32;color:#fff}
 .spotlight-kicker{font:700 .72rem/1.4 "Courier New",monospace;letter-spacing:.13em;color:#e2ca8b}
 .discovery-page #north-sea-gulf-title{color:#fff;margin:.5rem 0;font:500 clamp(2.4rem,5vw,4.2rem)/.95 Georgia,serif;letter-spacing:-.05em}
