@@ -22,14 +22,15 @@
 <script type="application/ld+json">${ARTICLE_SCHEMA_JSON}</script>
 <link rel="stylesheet" href="/style.css">
 <link rel="stylesheet" href="/assets/css/profile-polish.css">
-<link rel="stylesheet" href="/assets/css/benelux-series.css?v=20261205-portfolio-v2">
+<link rel="stylesheet" href="/assets/css/portfolio-article.css?v=20261205-portfolio-v3">
 ${styles}
-<script defer src="/assets/js/benelux-article-tools.js"></script>
+<script defer src="/assets/js/portfolio-article.js"></script>
 <script defer src="/assets/js/site-navigation.js"></script>
 ${scripts}
 </head>
-<body id="page-top" class="portfolio-page calm-site benelux-article">
+<body id="page-top" class="portfolio-page calm-site portfolio-article">
 <a class="skip" href="#article">Skip to article</a>
+<progress class="reading-progress" aria-label="Article reading progress" max="100" value="0" data-reading-progress></progress>
 <header>
 <a class="brand" href="/#home"><b class="mark">am<span>.</span></b> Ahmed Mahmoud</a>
 <nav aria-label="Main navigation">
@@ -57,7 +58,7 @@ ${OPTIONAL_VIDEO_BLOCK}
 <div class="article-reader-layout">
 <aside class="article-toc"><details data-reader-toc><summary>In this article</summary><ol>${TABLE_OF_CONTENTS}</ol></details></aside>
 <div class="article-reading-column">
-<div class="reader-utilities">${READER_CONTROLS}</div>
+<div class="reader-utilities" role="group" aria-label="Reading preferences"><span class="reading-time">Reading time: <strong>${READ_MINUTES} minutes</strong></span><div class="reading-text-controls" role="group" aria-label="Article text size"><button type="button" data-text-size="decrease" aria-label="Make article text smaller">A−</button><button type="button" data-text-size="reset" aria-label="Reset article text size">A</button><button type="button" data-text-size="increase" aria-label="Make article text larger">A+</button><span class="reader-control-status" data-text-size-status aria-live="polite">Article text size: standard</span></div><a class="back-knowledge" href="/knowledge/index.html">All knowledge</a></div>
 <article class="article-body">${ARTICLE_SECTIONS}</article>
 <section class="article-end-tools" aria-label="Share and continue reading"><h2>Continue reading</h2><p>Explore the next useful article in this series.</p><div class="share-actions"><button type="button" data-share-article>Share article</button></div><div class="next-reading">${RELATED_ARTICLES}</div></section>
 </div>
