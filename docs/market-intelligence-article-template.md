@@ -10,7 +10,7 @@ This reusable page pattern is for evidence-led Benelux–Gulf market articles.
 4. Add an optional YouTube button with `data-youtube-id` and `data-video-title`. The player loads only after a click using youtube-nocookie. Omit the block when no relevant video is ready.
 5. Include at least four useful visual modules: each must answer a reader question, have a text equivalent/accessible label, a caption, data year and source or explicit framework label. Do not use decorative visuals to imply unsupported figures.
 6. Keep the copyable prompt adjacent to its explanation. Keep share and related reading at the end.
-7. Update the Knowledge index, sitemap and series roadmap only when the article is approved for publication. Remove `noindex` from drafts only at that point.
+7. Update the Knowledge index, sitemap and series roadmap only when the article is approved for publication. Set the robots directive explicitly for drafts/public pages and increment the stylesheet query version when the shared series stylesheet changes. Remove `noindex` from drafts only at that point.
 
 ## Evidence rules
 
