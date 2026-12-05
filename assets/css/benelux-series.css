@@ -78,13 +78,13 @@
 .share-actions a{background:transparent;color:var(--ns-ink)}
 .next-reading{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem}
 .next-reading article{padding:1.1rem;border:1px solid var(--ns-line);border-radius:14px;background:var(--ns-panel)}
-@media(max-width:850px){.article-reader-layout{display:block}.article-toc{position:static;margin-bottom:1rem}.article-purpose dl{grid-template-columns:1fr}.country-cards{grid-template-columns:1fr}.next-reading{grid-template-columns:1fr 1fr}.ns2g-banner{grid-template-columns:1fr}.ns2g-banner-copy{grid-row:1;padding:1.6rem 1.5rem 1rem}.ns2g-banner-map{min-height:190px}.ns2g-banner-copy strong{font-size:clamp(3.1rem,16vw,5rem)}}
+@media(max-width:850px){.article-reader-layout{display:block}.article-toc{position:static;margin-bottom:1rem}.article-purpose dl{grid-template-columns:1fr}.country-cards{grid-template-columns:1fr}.next-reading{grid-template-columns:1fr}.ns2g-banner{grid-template-columns:1fr}.ns2g-banner-copy{grid-row:1;padding:1.6rem 1.5rem 1rem}.ns2g-banner-map{min-height:190px}.ns2g-banner-copy strong{font-size:clamp(3.1rem,16vw,5rem)}}
 @media(max-width:560px){.benelux-article .article-page{width:min(calc(100% - 1.15rem),1200px)}.ns2g-banner{border-radius:16px;min-height:0}.ns2g-banner-map{min-height:155px}.map-label,.map-city{font-size:.57rem}.trip-row,.share-bars>div{grid-template-columns:6.5rem minmax(2rem,1fr) 3.4rem;gap:.45rem}.trip-row>span,.share-bars>div>span{font-size:.8rem}.trip-row strong,.share-bars b{font-size:.83rem}.opportunity-steps{grid-template-columns:1fr}.next-reading{grid-template-columns:1fr}.article-meta-row span{font-size:.78rem;padding:.4rem .65rem}.reader-utilities{font-size:.84rem}}
 @media(prefers-reduced-motion:reduce){.benelux-article *{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}}
 
 .knowledge-series-spotlight{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(230px,.8fr);gap:clamp(1.3rem,4vw,3rem);align-items:center;margin:1.5rem auto 2rem;width:min(100% - 2rem,1180px);padding:clamp(1.35rem,4vw,3rem);border-radius:20px;background:#183f35;color:#fff;box-shadow:0 20px 50px #173f3518}
 .spotlight-kicker{font:700 .72rem/1.4 ui-monospace,SFMono-Regular,Menlo,monospace;letter-spacing:.13em;color:#e8c77d}
-.knowledge-series-spotlight h2{margin:.5rem 0;color:#fff;font:500 clamp(2.4rem,5vw,4.2rem)/.95 Georgia,serif;letter-spacing:-.05em}
+.discovery-page .knowledge-series-spotlight h2{color:#fff;margin:.5rem 0;color:#fff;font:500 clamp(2.4rem,5vw,4.2rem)/.95 Georgia,serif;letter-spacing:-.05em}
 .spotlight-deck{margin:.5rem 0 1rem;color:#dbe7dc;font-size:1.1rem;font-weight:650}
 .knowledge-series-spotlight .spotlight-copy>p:not(.spotlight-kicker):not(.spotlight-deck){max-width:60ch;color:#ecf0e9;line-height:1.65}
 .spotlight-link{display:inline-flex;gap:.7rem;align-items:center;margin-top:.7rem;padding:.8rem 1rem;border-radius:8px;background:#fff;color:#183f35;font-weight:750;text-decoration:none}
