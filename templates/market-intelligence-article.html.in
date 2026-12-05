@@ -6,10 +6,7 @@
 <meta name="description" content="${META_DESCRIPTION}">
 <link rel="canonical" href="https://ahmedqualityops.com/articles/${SLUG}/index.html">
 <meta property="og:type" content="article"><meta property="og:title" content="${TITLE}"><meta property="og:description" content="${META_DESCRIPTION}">
-<script type="application/ld+json">${ARTICLE_SCHEMA_JSON}</script>
-<link rel="stylesheet" href="/assets/css/generated/page-b6665f9debab.css">
-<link rel="stylesheet" href="/assets/css/benelux-series.css">
-<script defer src="/assets/js/benelux-article-tools.js"></script>
+<script type="application/ld+json">${ARTICLE_SCHEMA_JSON}</script>${styles}<link rel="stylesheet" href="/assets/css/benelux-series.css">${scripts}<script defer src="/assets/js/benelux-article-tools.js"></script>
 </head>
 <body class="article-reader-page benelux-article">
 <a class="skip" href="#article">Skip to article</a>
@@ -18,10 +15,13 @@
 <nav class="library-breadcrumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/knowledge/index.html">Knowledge</a></li><li><span aria-current="page">${ARTICLE_TITLE_SHORT}</span></li></ol></nav>
 <header class="article-page-header">
 <!-- Series banner: update the series name and visually descriptive image/alt text. -->
-<div class="ns2g-banner">…</div>
+<div class="ns2g-banner" role="img" aria-label="${BANNER_ALT}">
+  <div class="ns2g-banner-copy"><span class="banner-kicker">${SERIES_LABEL}</span><strong>${SERIES_NAME}</strong><span>${SERIES_SUBTITLE}</span></div>
+  <div class="ns2g-banner-map" aria-hidden="true"><span class="map-label label-north">NORTH SEA</span><span class="map-label label-gulf">GULF</span><span class="map-city city-benelux">BENELUX</span><span class="map-city city-muscat">MUSCAT</span><span class="map-city city-gulf">GULF MARKETS</span><svg viewBox="0 0 720 260" preserveAspectRatio="xMidYMid meet"><path d="M75 64 C218 24 288 116 376 113 S512 58 635 83"/><path d="M75 64 C214 106 278 218 402 193 S532 100 635 83"/><circle cx="75" cy="64" r="10"/><circle cx="635" cy="83" r="10"/><circle cx="402" cy="193" r="6"/></svg></div>
+</div>
 <p class="eyebrow">${CATEGORY} · Part ${PART_NUMBER}</p><h1>${TITLE}</h1><p class="article-deck">${DECK}</p>
 <div class="article-meta-row"><span><strong>${READ_MINUTES} min</strong> estimated read</span><span>${DATA_YEAR}</span><span>${UPDATED_DATE}</span></div>
-<!-- Optional video: add a button with data-youtube-id and data-video-title. The embed is lazy, privacy-enhanced, and activated by the reader. -->
+<!-- Optional video: include this section when a relevant YouTube briefing is ready. The privacy-enhanced player loads only after the reader activates it. -->
 ${OPTIONAL_VIDEO_BLOCK}
 </header>
 <div class="article-reader-layout"><aside class="article-toc"><details data-reader-toc><summary>In this article</summary><ol>${TABLE_OF_CONTENTS}</ol></details></aside>
