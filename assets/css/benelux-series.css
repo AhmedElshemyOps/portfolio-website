@@ -84,7 +84,7 @@
 
 .knowledge-series-spotlight{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(230px,.8fr);gap:clamp(1.3rem,4vw,3rem);align-items:center;margin:1.5rem auto 2rem;width:min(100% - 2rem,1180px);padding:clamp(1.35rem,4vw,3rem);border-radius:20px;background:#183f35;color:#fff;box-shadow:0 20px 50px #173f3518}
 .spotlight-kicker{font:700 .72rem/1.4 ui-monospace,SFMono-Regular,Menlo,monospace;letter-spacing:.13em;color:#e8c77d}
-.discovery-page .knowledge-series-spotlight h2{color:#fff;margin:.5rem 0;color:#fff;font:500 clamp(2.4rem,5vw,4.2rem)/.95 Georgia,serif;letter-spacing:-.05em}
+.discovery-page #north-sea-gulf-title{color:#fff;margin:.5rem 0;color:#fff;font:500 clamp(2.4rem,5vw,4.2rem)/.95 Georgia,serif;letter-spacing:-.05em}
 .spotlight-deck{margin:.5rem 0 1rem;color:#dbe7dc;font-size:1.1rem;font-weight:650}
 .knowledge-series-spotlight .spotlight-copy>p:not(.spotlight-kicker):not(.spotlight-deck){max-width:60ch;color:#ecf0e9;line-height:1.65}
 .spotlight-link{display:inline-flex;gap:.7rem;align-items:center;margin-top:.7rem;padding:.8rem 1rem;border-radius:8px;background:#fff;color:#183f35;font-weight:750;text-decoration:none}
