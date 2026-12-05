@@ -19,3 +19,16 @@ Use comparable source definitions, preserve country-of-residence versus national
 ## Reader experience
 
 The page inherits the site's shared article reader and header/footer. The small series stylesheet is responsive; the interaction script provides copy, share fallback and click-to-load video. Maintain keyboard focus visibility, semantic headings, visible captions and minimum 44px action targets.
+
+
+## Migrating an existing article into the new design
+
+Keep the original article as the source of truth. For each page migrated:
+
+1. Copy the article body verbatim, including headings, image captions, tables, links and citation wording. Make design changes in the shared shell and stylesheet, not in the article text.
+2. Keep the existing path and canonical URL exactly the same. Preserve the title, description, author, publication and modification dates, robots directives, social metadata, structured data and internal links.
+3. Replace only the old visual shell with the portfolio header and footer: the `am.` mark, current portfolio navigation, pale sage background, forest-green accents, shared favicon and common footer.
+4. Check the page at phone, tablet and desktop widths; test the menu, in-page links, downloads, images and keyboard focus; compare the migrated body text with its source before release.
+5. Migrate one article at a time and retain a review copy of the original page. Only change SEO metadata when there is a specific, reviewed reason.
+
+The draft publication's `noindex,follow` directive is specific to its review status. Do not copy that directive onto already published articles during a visual migration.
