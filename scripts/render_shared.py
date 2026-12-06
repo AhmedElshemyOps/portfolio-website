@@ -116,7 +116,8 @@ def render(source, path, root=ROOT):
         source = source[:start] + html + source[end:]
     # All shared assets are explicit, single references. Remove legacy entry points.
     source = re.sub(r'<link\b[^>]*href="/assets/css/(?:site-navigation|site-chrome)\.css[^\"]*"[^>]*>', '', source)
-    source = re.sub(r'<script\b[^>]*src="/assets/js/site-navigation\.js[^\"]*"[^>]*>\s*</script>', '', source)
+    if 'knowledge-masthead' not in source:
+        source = re.sub(r'<script\b[^>]*src="/assets/js/site-navigation\.js[^\"]*"[^>]*>\s*</script>', '', source)
     source = re.sub(r'<link\b[^>]*href="/assets/css/footer\.css[^\"]*"[^>]*>', '', source)
     assets = SHARED_CSS if shared_footer or shared_header else ''
     if shared_footer:

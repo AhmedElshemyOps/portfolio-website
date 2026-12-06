@@ -19,7 +19,8 @@ def audit(root=ROOT):
         active_ui=[n for n in nodes if any(c.startswith('newsletter-') or c=='article-newsletter' for c in n['attrs'].get('class','').split()) or 'data-newsletter-form' in n['attrs']]
         if active_ui:issues.append('Subscription UI remains')
         if re.search(r'<script\b[^>]*newsletter\.js|href=["\']/newsletter/|sibforms\.com',source,re.I):issues.append('Subscription link or service remains')
-        if not redirects and sum(n['tag']=='footer' and 'platform-footer' in n['attrs'].get('class','').split() for n in nodes)!=1:issues.append('Expected one shared footer')
+        expected_footer = 'knowledge-footer' if relative == 'knowledge/index.html' else 'platform-footer'
+        if not redirects and sum(n['tag']=='footer' and expected_footer in n['attrs'].get('class','').split() for n in nodes)!=1:issues.append('Expected one shared footer')
         if relative.startswith('articles/') and sum('article-finish' in n['attrs'].get('class','').split() for n in nodes)!=1:issues.append('Expected one shared article finish')
         counts=collections.Counter(n['attrs'].get('id') for n in nodes if n['attrs'].get('id'))
         if any(v>1 for v in counts.values()):issues.append('Duplicate IDs')

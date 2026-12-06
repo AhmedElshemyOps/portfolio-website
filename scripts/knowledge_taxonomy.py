@@ -118,7 +118,7 @@ def render_hub(root,registry,source):
         label=(x['seriesTitle']+(' · Article '+str(x['seriesPosition']) if x.get('seriesPosition') else ' · Overview')) if x.get('seriesId') else 'Independent field guide'
         badge='<span class="knowledge-video-badge">Includes video</span>' if x['url'] in video_urls else ''
         cards.append('<article class="knowledge-card" data-knowledge-card '+attrs+'><a href="'+e(x['url'])+'"><span>'+e(x['primaryCategory'])+'</span><h2>'+e(x['title'])+'</h2>'+badge+'<p>'+e(x['summary'])+'</p><p class="knowledge-card-subcategory">'+e(x['subcategory'])+'</p><ul class="knowledge-tags" aria-label="Topics">'+''.join('<li>'+e(tag)+'</li>' for tag in x['tags'][:3])+'</ul><small>'+e(label)+' · '+str(x['readingTime'])+' min estimated read</small></a></article>')
-    source=re.sub(r'<div class="knowledge-grid">.*?</div>(?=<div class="(?:library-pagination|knowledge-empty)")','<div class="knowledge-grid">'+''.join(cards)+'</div>',source,flags=re.S)
+    source=re.sub(r'<div class="knowledge-grid">.*?</div>(?=\s*<div class="(?:library-pagination|knowledge-empty)")','<div class="knowledge-grid">'+''.join(cards)+'</div>',source,flags=re.S)
     series='<section class="featured-strip knowledge-series" aria-labelledby="series-heading"><header><span class="eyebrow">Follow a learning sequence</span><h2 id="series-heading">Editorial series</h2><p>Series connect articles across categories. Follow the sequence or choose a specific method.</p></header><div>'
     for sid,title in sorted({(x['seriesId'],x['seriesTitle']) for x in registry if x.get('seriesId')}):
         members=[x for x in registry if x['seriesId']==sid and x.get('seriesPosition')]
@@ -132,5 +132,7 @@ def render_hub(root,registry,source):
     strip='<section class="featured-strip" aria-labelledby="featured-title"><header><span class="eyebrow">Put a method into practice</span><h2 id="featured-title">Practical guides</h2></header><div>'+''.join('<a href="'+x['url']+'"><small>'+e(x['primaryCategory'])+'</small><strong>'+e(x['title'])+'</strong><span>'+str(x['readingTime'])+' min estimated read →</span></a>' for x in featured)+'</div></section>'
     source=re.sub(r'<section class="featured-strip" aria-labelledby="featured-title">.*?</section>',strip,source,flags=re.S)
     source=re.sub(r'"numberOfItems":\s*\d+','"numberOfItems":'+str(len(registry)),source)
-    if '/assets/css/knowledge-taxonomy.css' not in source:source=source.replace('</head>','<link rel="stylesheet" href="/assets/css/knowledge-taxonomy.css"></head>')
+    # The portfolio's curated Knowledge landing page has its own responsive
+    # shell; do not attach the legacy catalogue theme when publishing an article.
+    if '/assets/css/knowledge-taxonomy.css' not in source and 'portfolio-knowledge' not in source:source=source.replace('</head>','<link rel="stylesheet" href="/assets/css/knowledge-taxonomy.css"></head>')
     return source

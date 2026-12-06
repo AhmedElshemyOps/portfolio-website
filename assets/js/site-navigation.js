@@ -1,7 +1,7 @@
 /* Progressive enhancement: links remain available when JavaScript is disabled. */
 (() => {
   'use strict';
-  const header = document.querySelector('.masthead, .editorial-masthead');
+  const header = document.querySelector('.masthead, .editorial-masthead, .knowledge-masthead');
   const nav = header?.querySelector('[aria-label="Primary navigation"]');
   const toggle = header?.querySelector('[data-navigation-toggle]');
   if (!nav || !toggle) return;
