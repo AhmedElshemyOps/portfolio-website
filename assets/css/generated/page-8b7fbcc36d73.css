@@ -710,3 +710,6 @@ body.portfolio-page.calm-site.portfolio-knowledge{--ink:#193b32;--muted:#53635d;
 .portfolio-knowledge .knowledge-footer nav a{color:#315845;font-size:.88rem;text-underline-offset:3px}
 .portfolio-knowledge .knowledge-footer .footlegal{padding-top:1rem;margin-top:1rem;border-top:1px solid #d7dfd8;font-size:.76rem}
 @media(max-width:760px){.portfolio-knowledge .knowledge-masthead[data-navigation-ready] .static-menu-toggle{display:inline-flex}.portfolio-knowledge .knowledge-footer .footinner{grid-template-columns:1fr}.portfolio-knowledge .knowledge-footer nav{gap:.65rem 1rem}}
+.portfolio-knowledge .knowledge-footer{display:block}
+.portfolio-knowledge .knowledge-footer>.footinner{width:min(1480px,94%);max-width:1480px;grid-template-columns:minmax(200px,1fr) minmax(220px,1.35fr) minmax(280px,1.5fr);gap:clamp(1rem,3vw,2.4rem)}
+@media(max-width:760px){.portfolio-knowledge .knowledge-footer>.footinner{grid-template-columns:1fr}}
