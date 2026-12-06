@@ -29,6 +29,7 @@ def inline(text):
 
 def body_html(text):
     out, headings, ids, paragraph = [], [], set(), []
+    code_number = 0
     lines = text.splitlines(); i = 0
     def flush():
         if paragraph:
@@ -40,7 +41,8 @@ def body_html(text):
             while i < len(lines) and not lines[i].startswith('```'):
                 code.append(lines[i]); i += 1
             if i == len(lines): raise ValueError('Unclosed code block')
-            i += 1; out.append('<pre><code>'+escape('\n'.join(code))+'</code></pre>')
+            i += 1; code_number += 1; code_id = f'article-code-{code_number}'
+            out.append('<div class="prompt-card"><div class="prompt-card-top"><h3>Copy this block</h3><button type="button" class="copy-prompt" data-copy-prompt="'+code_id+'">Copy</button><span class="copy-status" aria-live="polite"></span></div><pre><code id="'+code_id+'">'+escape('\n'.join(code))+'</code></pre></div>')
         elif re.match(r'^#{2,4} ', line):
             flush(); level = len(line.split(' ')[0]); title = line[level+1:]
             base = re.sub(r'[^a-z0-9]+', '-', title.lower()).strip('-') or 'section'
@@ -56,8 +58,16 @@ def body_html(text):
                 line = lines[i]; i += 1
             out.append('<'+tag+'>'+''.join(items)+'</'+tag+'>')
         elif not line.strip(): flush()
-        elif line.startswith('# ') or line.startswith('|') or line.startswith('!['):
-            raise ValueError('Use title metadata, paragraphs, ## headings, lists and links; tables/images require an editorial review.')
+        elif line.startswith('!['):
+            flush(); m = re.fullmatch(r'!\[([^\]]+)\]\(([^\s)]+)(?:\s+"([^"]*)")?\)', line)
+            if not m: raise ValueError('Use Markdown image syntax with descriptive alt text and an optional caption.')
+            alt, url, caption = m.groups(); parts = urlsplit(url)
+            if parts.scheme not in ('', 'https') or url.startswith('//') or (not parts.scheme and not url.startswith('/')):
+                raise ValueError('Article images must use a site-root path or HTTPS URL.')
+            caption_html = '<figcaption>'+escape(caption or alt)+'</figcaption>'
+            out.append('<figure class="article-visual"><img src="'+escape(url,quote=True)+'" alt="'+escape(alt,quote=True)+'" loading="lazy">'+caption_html+'</figure>')
+        elif line.startswith('# ') or line.startswith('|'):
+            raise ValueError('Use title metadata, paragraphs, ## headings, lists, links and descriptive Markdown images. Tables require an editorial review.')
         else: paragraph.append(line)
     flush()
     if not headings: raise ValueError('Add at least one ## section heading')
@@ -82,16 +92,39 @@ def page(meta,text):
     minutes = max(1,math.ceil(len(text.split())/220))
     schema = {'@context':'https://schema.org','@type':'Article','headline':meta['title'],'description':meta['description'],'url':BASE+url,'datePublished':meta['published'],'dateModified':meta['updated'],'author':{'@type':'Person','name':'Ahmed Mahmoud','url':BASE+'/profile/index.html'}}
     schema_json = json.dumps(schema,ensure_ascii=False).replace('<', chr(92)+'u003c')
-    styles = ''.join('<link rel="stylesheet" href="/assets/css/'+name+'.css"/>' for name in ('launch-pages','discovery','article-field-manual'))
-    scripts = ''.join('<script defer src="/assets/js/'+name+'.js"></script>' for name in ('site-config','analytics','discovery','saved-reading','article-reader'))
     toc = ''.join('<li><a href="#'+ident+'">'+e(title)+'</a></li>' for ident,title in headings)
+    series_banner = ''
+    if meta.get('series_id'):
+        manifest = json.loads((ROOT / 'content/series-banners.json').read_text())
+        design = manifest['designs'].get(meta['series_id'])
+        if design:
+            image = design['background']
+            series_banner = '<figure class="article-series-banner"><img src="'+e(image,quote=True)+'" alt="'+e(design['label'],quote=True)+' series banner" loading="eager"><figcaption>Part '+str(meta.get('series_number',''))+' · '+e(design['label'])+'</figcaption></figure>'
+    video_module = ''
+    video_id = meta.get('youtube_id','')
+    if video_id:
+        if not re.fullmatch(r'[\w-]{11}',video_id): raise ValueError('youtube_id must be an 11-character YouTube video ID')
+        video_title = e(meta.get('youtube_title') or (meta['title']+' video briefing'),quote=True)
+        video_module = '<section class="video-briefing" data-video-module aria-label="Video briefing"><h2>Watch the briefing</h2><button type="button" data-youtube-id="'+e(video_id,quote=True)+'" data-video-title="'+video_title+'">Play video</button></section>'
+    related_articles = ''
+    related_urls = meta.get('relatedArticles', [])
+    if related_urls:
+        registry = json.loads((ROOT / 'content/article-registry.json').read_text())
+        by_url = {row['url']:row for row in registry}
+        cards = []
+        for related_url in related_urls:
+            row = by_url.get(related_url)
+            if row and row['url'] != url:
+                cards.append('<article><span>RELATED READING</span><h3><a href="'+e(row['url'],quote=True)+'">'+e(row['title'])+'</a></h3><p>'+e(row.get('description',''))+'</p></article>')
+        if cards: related_articles = '<div class="next-reading">'+''.join(cards)+'</div>'
     template = Template((ROOT / 'templates/finished-article-reader.html.in').read_text(encoding='utf-8').removesuffix('\n'))
     html = template.substitute(
         title=e(meta['title']), title_attr=e(meta['title'], quote=True),
         description=e(meta['description']), description_attr=e(meta['description'], quote=True),
-        canonical=BASE+url, styles=styles, scripts=scripts, schema_json=schema_json,
+        canonical=BASE+url, schema_json=schema_json,
         marker=MARKER, topic=e(meta['topic']), minutes=minutes,
         published=e(meta['published']), updated=e(meta['updated']), toc=toc, body=body,
+        series_banner=series_banner, video_module=video_module, related_articles=related_articles,
     )
     return html, dict(id=meta['slug'],title=meta['title'],url=url,description=meta['description'],category=meta['topic'],pillar=meta['topic'],series=meta.get('series',meta['topic']),type='Article',contentType='Field guide',readingTime=minutes,wordCount=len(text.split()),headings=[x[1] for x in headings],tags=meta.get('tags',[]),learningPaths=[],updated=meta['updated'])
 
@@ -140,10 +173,12 @@ def publish(root,meta,text,replace=False):
                 sibling=root/row['url'].lstrip('/');sibling.write_text(render(sibling.read_text(),sibling,root))
         home = root/'index.html'; html = home.read_text()
         match = re.search(r'(<script type="application/json" id="homepage-article-data">)(.*?)(</script>)',html,re.S)
-        if not match: raise ValueError('Homepage article listing not found')
-        entries = json.loads(match[2]); entries = [x for x in entries if x['url']!=record['url']]
-        entries.append({k:record[k] for k in ('url','title','description','pillar')})
-        home.write_text(html[:match.start(2)]+json.dumps(entries,ensure_ascii=False).replace('<','\\u003c')+html[match.end(2):])
+        # Portfolio homepages may intentionally omit an article feed. Knowledge
+        # remains discoverable through its dedicated, registered library route.
+        if match:
+            entries = json.loads(match[2]); entries = [x for x in entries if x['url']!=record['url']]
+            entries.append({k:record[k] for k in ('url','title','description','pillar')})
+            home.write_text(html[:match.start(2)]+json.dumps(entries,ensure_ascii=False).replace('<','\\u003c')+html[match.end(2):])
         original_root = build_search_feeds.ROOT
         try: build_search_feeds.ROOT=root; build_search_feeds.build()
         finally: build_search_feeds.ROOT=original_root

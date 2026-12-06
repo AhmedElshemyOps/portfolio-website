@@ -40,3 +40,18 @@
 @media(max-width:600px) {
  .calm-site:not(.calm-app) main :is(.reader-starts,.reader-browse-details,.specialist-paths) { width:calc(100% - 40px); }
 }
+
+/* North Sea to Gulf series spotlight uses the portfolio's green identity. */
+.knowledge-series-spotlight{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(230px,.8fr);gap:clamp(1.3rem,4vw,3rem);align-items:center;margin:1.5rem auto 2rem;width:min(100% - 2rem,1180px);padding:clamp(1.35rem,4vw,3rem);border-radius:16px;background:#193b32;color:#fff}
+.knowledge-series-spotlight .spotlight-kicker{font:700 .72rem/1.4 "Courier New",monospace;letter-spacing:.13em;color:#e2ca8b}
+.knowledge-series-spotlight #north-sea-gulf-title{color:#fff;margin:.5rem 0;font:500 clamp(2.4rem,5vw,4.2rem)/.95 Georgia,serif;letter-spacing:-.05em}
+.knowledge-series-spotlight .spotlight-deck{margin:.5rem 0 1rem;color:#dbe7dc;font-size:1.1rem;font-weight:650}
+.knowledge-series-spotlight .spotlight-copy>p:not(.spotlight-kicker):not(.spotlight-deck){max-width:60ch;color:#ecf0e9;line-height:1.65}
+.knowledge-series-spotlight .spotlight-link{display:inline-flex;gap:.7rem;align-items:center;margin-top:.7rem;padding:.8rem 1rem;border-radius:6px;background:#fff;color:#193b32;font-weight:750;text-decoration:none}
+.knowledge-series-spotlight .spotlight-link:focus-visible{outline:3px solid #e2ca8b;outline-offset:3px}
+.knowledge-series-spotlight .spotlight-stats{display:grid;gap:.6rem;padding:1.2rem;border:1px solid #ffffff3d;border-radius:12px;background:#ffffff0b}
+.knowledge-series-spotlight .spotlight-stats span{display:flex;justify-content:space-between;gap:1rem;padding:.55rem .1rem;border-bottom:1px solid #ffffff30;color:#e2ca8b;font:700 .78rem "Courier New",monospace;letter-spacing:.07em}
+.knowledge-series-spotlight .spotlight-stats strong{color:#fff;font:600 .92rem/1.3 Arial,sans-serif;letter-spacing:0}
+.knowledge-series-spotlight .spotlight-stats small{margin-top:.3rem;color:#d3dfd5}
+@media(max-width:850px){.knowledge-series-spotlight{grid-template-columns:1fr}}
+@media(max-width:620px){.knowledge-series-spotlight{margin:1rem auto}.knowledge-series-spotlight .spotlight-stats{grid-template-columns:1fr 1fr}.knowledge-series-spotlight .spotlight-stats small{grid-column:1/-1}}

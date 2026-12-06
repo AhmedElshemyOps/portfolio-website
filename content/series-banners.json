@@ -47,6 +47,12 @@
       "option": "A",
       "background": "/assets/series-banners/operations-systems.webp",
       "master": "/assets/series-banners/operations-systems-master.webp"
+    },
+    "north-sea-to-gulf": {
+      "label": "North Sea to Gulf: Benelux–Gulf Market Intelligence",
+      "option": "B",
+      "background": "/assets/series-banners/north-sea-to-gulf.svg",
+      "master": "/assets/series-banners/north-sea-to-gulf.svg"
     }
   },
   "articles": [
@@ -1367,6 +1373,16 @@
       "series": "Hotel Apartment Operational Excellence",
       "number": null,
       "kind": "Series overview"
+    },
+    {
+      "url": "/articles/benelux-outbound-travel-market/index.html",
+      "title": "The Benelux Outbound Travel Market: A B2B Opportunity Map",
+      "design": "north-sea-to-gulf",
+      "option": "B",
+      "series": "North Sea to Gulf: Benelux–Gulf Market Intelligence",
+      "number": 1,
+      "kind": "Article",
+      "total": 1
     }
   ]
 }
