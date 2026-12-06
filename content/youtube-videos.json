@@ -423,6 +423,69 @@
       "embedStatus": "unknown",
       "embedReason": "Public article markup contains the player; current YouTube availability and privacy status were not rechecked.",
       "embedCheckedOn": null
+    },
+    {
+      "videoId": "4B5cJW62Mg0",
+      "title": "Ahmed Quality Ops: Cruise Ships Are Huge But Your Room Is Tiny",
+      "privacyStatus": "unknown",
+      "videoType": "short",
+      "embedStatus": "unknown",
+      "embedReason": "Existing article embed; public player status has not been independently checked.",
+      "evidence": "Existing cruise article iframe and its linked YouTube destination."
+    },
+    {
+      "videoId": "SZKuLD7A3HE",
+      "title": "Ahmed Quality Ops: Why Your Next Cruise Should Be on a River",
+      "privacyStatus": "unknown",
+      "videoType": "short",
+      "embedStatus": "unknown",
+      "embedReason": "Existing article embed; public player status has not been independently checked.",
+      "evidence": "Existing cruise article iframe and its linked YouTube destination."
+    },
+    {
+      "videoId": "VW7ijf8-cvs",
+      "title": "Ahmed Quality Ops: Why Do Cruise Ships Leave Port So Early",
+      "privacyStatus": "unknown",
+      "videoType": "short",
+      "embedStatus": "unknown",
+      "embedReason": "Existing article embed; public player status has not been independently checked.",
+      "evidence": "Existing cruise article iframe and its linked YouTube destination."
+    },
+    {
+      "videoId": "ZYRvaGlz2EM",
+      "title": "Ahmed Quality Ops: How Do Cruise Ships Know Every Passenger Is Back",
+      "privacyStatus": "unknown",
+      "videoType": "short",
+      "embedStatus": "unknown",
+      "embedReason": "Existing article embed; public player status has not been independently checked.",
+      "evidence": "Existing cruise article iframe and its linked YouTube destination."
+    },
+    {
+      "videoId": "oUwFDR8AaZw",
+      "title": "Ahmed Quality Ops: Why Do Cruise Ships Keep Your Passport",
+      "privacyStatus": "unknown",
+      "videoType": "short",
+      "embedStatus": "unknown",
+      "embedReason": "Existing article embed; public player status has not been independently checked.",
+      "evidence": "Existing cruise article iframe and its linked YouTube destination."
+    },
+    {
+      "videoId": "GG6StzBkyZI",
+      "title": "Ahmed Quality Ops: Why Do Cruise Ships Have a Jail Onboard",
+      "privacyStatus": "unknown",
+      "videoType": "short",
+      "embedStatus": "unknown",
+      "embedReason": "Existing article embed; public player status has not been independently checked.",
+      "evidence": "Existing cruise article iframe and its linked YouTube destination."
+    },
+    {
+      "videoId": "xXhOwLpVSDk",
+      "title": "Ahmed Quality Ops: What Happens to Your Towel After a Cruise Ship Pool Day",
+      "privacyStatus": "unknown",
+      "videoType": "short",
+      "embedStatus": "unknown",
+      "embedReason": "Existing article embed; public player status has not been independently checked.",
+      "evidence": "Existing cruise article iframe and its linked YouTube destination."
     }
   ],
   "supplementalAuditCheckedOn": "2026-11-09"

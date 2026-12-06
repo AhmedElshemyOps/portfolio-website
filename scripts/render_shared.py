@@ -5,6 +5,7 @@ Run after template edits. --check reports drift without modifying any files.
 Every page uses one header/footer source; demo controls are preserved.
 """
 import argparse
+import json
 from pathlib import Path
 import re
 
@@ -22,12 +23,20 @@ def is_google_verification(path, root=ROOT):
             and path.read_text().strip() == 'google-site-verification: ' + path.name)
 
 
-def pages(root=ROOT):
-    return sorted(p for p in root.rglob('*.html') if not set(p.relative_to(root).parts) & EXCLUDED
+def pages(root=ROOT, include_legacy=False):
+    legacy_copies = set()
+    compatibility = root / 'maintenance/seo/active-legacy-articles.json'
+    if compatibility.exists():
+        legacy_copies = {entry['legacy_path'].lstrip('/')
+                         for entry in json.loads(compatibility.read_text())}
+    return sorted(p for p in root.rglob('*.html')
+                  if not set(p.relative_to(root).parts) & EXCLUDED
+                  and (include_legacy or p.relative_to(root).as_posix() not in legacy_copies)
                   and not is_google_verification(p, root))
 
 
 def render(source, path, root=ROOT):
+    article_page = path.relative_to(root).parts[0] == 'articles'
     # Legacy copies use their canonical article's rendering context.
     import json
     compatibility = root / 'maintenance/seo/active-legacy-articles.json'
@@ -178,14 +187,21 @@ def render(source, path, root=ROOT):
     from render_calm_design import render as render_calm_design
     from render_discovery_metadata import render as render_discovery_metadata
     source = render_calm_design(render_series_banners(render_library_navigation(source, path, root), path, root),path,root)
-    source = pack(render_discovery_metadata(source, path, root), path, root)
+    source = render_discovery_metadata(source, path, root)
+    if article_page:
+        from render_portfolio_article_shell import render as render_portfolio_article_shell
+        source = render_portfolio_article_shell(source, path, root)
+    source = pack(source, path, root)
     from build_field_atlas import STYLE as ATLAS_STYLE, stylesheet
     return stylesheet(source) if ATLAS_STYLE in source else source
 
 
-def apply(root=ROOT, check=False):
+def apply(root=ROOT, check=False, articles_only=False):
     changed = []
-    for path in pages(root):
+    page_list = pages(root)
+    if articles_only:
+        page_list = [path for path in page_list if path.relative_to(root).parts[0] == 'articles']
+    for path in page_list:
         original = path.read_text()
         updated = render(original, path, root)
         if updated != original:
@@ -203,10 +219,11 @@ def apply(root=ROOT, check=False):
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--check', action='store_true')
+    parser.add_argument('--articles-only', action='store_true', help='render only the existing article routes')
     args = parser.parse_args()
     from build_infraquote_styles import build
     build(check=args.check)
-    changed = apply(check=args.check)
+    changed = apply(check=args.check, articles_only=args.articles_only)
     if args.check and changed:
         raise SystemExit('Shared component drift:\n' + '\n'.join(changed))
     print(f'Shared components: {len(changed)} pages {"need updates" if args.check else "updated"}.')

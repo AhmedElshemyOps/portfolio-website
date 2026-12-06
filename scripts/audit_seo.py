@@ -69,7 +69,7 @@ def audit_pages(root=ROOT):
  # Use the same public-page boundary as shared rendering. Verification assets
  # and internal previews must not inflate SEO page or missing-metadata counts.
  from render_shared import pages
- return [p for p in pages(root) if 'tests' not in p.relative_to(root).parts]
+ return [p for p in pages(root, include_legacy=True) if 'tests' not in p.relative_to(root).parts]
 
 def duplicate_metadata(records):
  # Historical compatibility copies intentionally share their canonical metadata.

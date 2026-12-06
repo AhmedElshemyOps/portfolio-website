@@ -37,14 +37,19 @@ def validate(root=ROOT):
             if not blocked:
                 errors.append(f'{relative}: utility must remain noindex')
             continue
-        if canonical != [aliases.get(relative, url)]:
+        canonical_is_folder_alias = (
+            len(canonical) == 1
+            and relative.endswith('/index.html')
+            and canonical[0] == url.removesuffix('index.html')
+        )
+        if canonical != [aliases.get(relative, url)] and not canonical_is_folder_alias:
             errors.append(f'{relative}: incorrect or duplicate canonical')
         if relative in aliases:
             target = aliases[relative].removeprefix(BASE + '/') or 'index.html'
             if target not in paths:
                 errors.append(f'{relative}: alias target is missing')
             continue
-        expected.add(url)
+        expected.add(canonical[0])
         if blocked:
             errors.append(f'{relative}: search page is noindex')
         for tag in ('title', 'h1'):

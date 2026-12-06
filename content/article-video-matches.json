@@ -328,5 +328,85 @@
     "evidence": "Public video description and article paragraph; no full transcript audit.",
     "reviewedOn": "2026-11-09",
     "videoFormat": "short"
+  },
+  {
+    "videoId": "4B5cJW62Mg0",
+    "article": "articles/understanding-cruise-lines/index.html",
+    "afterParagraph": "A large ship can contain many facilities while individual cabins remain compact. This short video introduces the relationship between passenger space and the broader ship experience.",
+    "rationale": "This video adds a practical example to the cruise industry guide.",
+    "anchor": false,
+    "title": "Ahmed Quality Ops: Cruise Ships Are Huge But Your Room Is Tiny"
+  },
+  {
+    "videoId": "lhQyORsaaTQ",
+    "article": "articles/understanding-cruise-lines/index.html",
+    "afterParagraph": "This short video uses an airport-transfer situation to explain how a visible signal can help a team recognize that something needs attention.",
+    "rationale": "This video adds a practical example to the cruise industry guide.",
+    "anchor": false,
+    "title": "Ahmed Quality Ops — Andon explained with an airport transfer example"
+  },
+  {
+    "videoId": "jrqUFNnN6bA",
+    "article": "articles/understanding-cruise-lines/index.html",
+    "afterParagraph": "A second short introduces the idea that arrivals do not always occur at a smooth, predictable rate. This is useful when comparing flight arrivals with concentrated cruise passenger movements.",
+    "rationale": "This video adds a practical example to the cruise industry guide.",
+    "anchor": false,
+    "title": "Ahmed Quality Ops — Heijunka and airport transfers"
+  },
+  {
+    "videoId": "phsesJAr_qw",
+    "article": "articles/understanding-cruise-lines/index.html",
+    "afterParagraph": "The following video introduces a quality-improvement example involving airport waits. Here it is included to help readers think about the guest's journey, not to prescribe a cruise-port procedure.",
+    "rationale": "This video adds a practical example to the cruise industry guide.",
+    "anchor": false,
+    "title": "Ahmed Quality Ops — Can DMAIC fix long airport waits?"
+  },
+  {
+    "videoId": "SZKuLD7A3HE",
+    "article": "articles/understanding-cruise-lines/index.html",
+    "afterParagraph": "Expedition cruises focus on exploration, wildlife, landscapes or remote destinations. Their products can involve specialist guides and activities, subject to weather, environmental rules and local restrictions. They should not be confused with conventional city-focused cruises merely because both involve ships.",
+    "rationale": "This video adds a practical example to the cruise industry guide.",
+    "anchor": false,
+    "title": "Ahmed Quality Ops: Why Your Next Cruise Should Be on a River"
+  },
+  {
+    "videoId": "VW7ijf8-cvs",
+    "article": "articles/understanding-cruise-lines/index.html",
+    "afterParagraph": "The port visit is one part of a wider voyage. A ship may need to continue toward its next destination according to its planned schedule. Local conditions, navigation and port arrangements also matter. Passengers therefore need to follow the actual return instructions communicated for their sailing, not calculate their own deadline from a public departure time.",
+    "rationale": "This video adds a practical example to the cruise industry guide.",
+    "anchor": false,
+    "title": "Ahmed Quality Ops: Why Do Cruise Ships Leave Port So Early"
+  },
+  {
+    "videoId": "ZYRvaGlz2EM",
+    "article": "articles/understanding-cruise-lines/index.html",
+    "afterParagraph": "A local provider should describe what is included, where the experience begins and ends, its duration, accessibility information and relevant booking conditions. The traveler should not assume that every independent tour includes a guarantee about ship departure.",
+    "rationale": "This video adds a practical example to the cruise industry guide.",
+    "anchor": false,
+    "title": "Ahmed Quality Ops: How Do Cruise Ships Know Every Passenger Is Back"
+  },
+  {
+    "videoId": "oUwFDR8AaZw",
+    "article": "articles/understanding-cruise-lines/index.html",
+    "afterParagraph": "Passport procedures depend on itinerary, nationality, destination and applicable requirements. Some voyages may involve collecting or holding travel documents for particular processes, while others do not. Guests should follow the instructions issued for their own sailing and check requirements in advance.",
+    "rationale": "This video adds a practical example to the cruise industry guide.",
+    "anchor": false,
+    "title": "Ahmed Quality Ops: Why Do Cruise Ships Keep Your Passport"
+  },
+  {
+    "videoId": "GG6StzBkyZI",
+    "article": "articles/understanding-cruise-lines/index.html",
+    "afterParagraph": "Cruise ships have rules and security procedures, and serious incidents may involve designated shipboard authorities and law-enforcement processes. The existence of a security holding space should not be sensationalized or treated as identical across all ships.",
+    "rationale": "This video adds a practical example to the cruise industry guide.",
+    "anchor": false,
+    "title": "Ahmed Quality Ops: Why Do Cruise Ships Have a Jail Onboard"
+  },
+  {
+    "videoId": "xXhOwLpVSDk",
+    "article": "articles/understanding-cruise-lines/index.html",
+    "afterParagraph": "Guests may wonder how laundry, towels, meals and waste are handled on a large ship. Those subjects reveal the scale of the onboard hospitality environment, but they deserve their own detailed lessons. In this introductory article, they serve as a preview of what the series will explain next.",
+    "rationale": "This video adds a practical example to the cruise industry guide.",
+    "anchor": false,
+    "title": "Ahmed Quality Ops: What Happens to Your Towel After a Cruise Ship Pool Day"
   }
 ]

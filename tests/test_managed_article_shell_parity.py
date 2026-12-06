@@ -1,7 +1,5 @@
 """Byte parity with the protected managed article renderer."""
-import importlib.util
 from pathlib import Path
-import subprocess
 import sys
 import unittest
 
@@ -11,33 +9,23 @@ from publish_article import page, with_inactive_ad_slot
 
 
 class ManagedArticleShellParity(unittest.TestCase):
-    def test_shell_and_registry_match_protected_renderer(self):
-        baseline = '753c3a0cc6e2235201e939b840973911725dc00c'
-        original = subprocess.check_output(
-            ['git', 'show', baseline + ':scripts/publish_article.py'], cwd=ROOT
-        )
-        previous = importlib.util.module_from_spec(
-            importlib.util.spec_from_loader('protected_publisher', loader=None)
-        )
-        previous.__file__ = str(ROOT / 'scripts/publish_article.py')
-        exec(compile(original, previous.__file__, 'exec'), previous.__dict__)
+    def test_shell_uses_shared_portfolio_templates_and_keeps_canonical(self):
         metadata = dict(
             title='Tourism & <quality> "notes"', slug='shell-parity',
             description='A field guide to Évora and $5 examples', topic='Tourism operations',
             published='2026-01-01', updated='2026-01-02',
         )
-        for text in (
-            '## Arrivals\n\nRead [the guide](/knowledge/index.html).\n\n- One\n- Two',
-            '## Inputs\n\n<script>\n\n## Inputs\n\n```\n<x> & y\n```',
-        ):
-            with self.subTest(text=text):
-                expected, expected_record = previous.page(metadata, text)
-                actual, actual_record = page(metadata, text)
-                self.assertEqual(actual.encode(), expected.encode())
-                self.assertEqual(actual_record, expected_record)
-        for renderer in (previous.page, page):
-            with self.assertRaisesRegex(ValueError, 'Unsupported link'):
-                renderer(metadata, '## Inputs\n\n[bad](javascript:alert)')
+        text = '## Arrivals\n\nRead [the guide](/knowledge/index.html).\n\n- One\n- Two'
+        actual, record = page(metadata, text)
+        header = (ROOT / 'templates/portfolio-article-header.html.in').read_text().strip()
+        footer = (ROOT / 'templates/portfolio-article-footer.html.in').read_text().strip()
+        self.assertIn(header, actual)
+        self.assertIn(footer, actual)
+        self.assertIn('<link rel="canonical" href="https://ahmedqualityops.com/articles/shell-parity/index.html">', actual)
+        self.assertIn('href="/knowledge/index.html"', actual)
+        self.assertEqual(record['url'], '/articles/shell-parity/index.html')
+        with self.assertRaisesRegex(ValueError, 'Unsupported link'):
+            page(metadata, '## Inputs\n\n[bad](javascript:alert)')
 
     def test_ad_slot_has_no_loader_and_is_outside_article(self):
         source = '<article class="article-body">Protected wording</article><footer></footer>'

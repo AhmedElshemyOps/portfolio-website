@@ -27,19 +27,11 @@
   <script defer src="/assets/js/portfolio-article.js"></script>
   <script type="application/ld+json">${schema_json}</script>
 </head>
-<body class="portfolio-page calm-site portfolio-article" id="page-top">
+<body class="portfolio-page portfolio-article" id="page-top">
   ${marker}
   <a class="skip" href="#article">Skip to article</a>
   <progress class="reading-progress" aria-label="Article reading progress" max="100" value="0" data-reading-progress></progress>
-  <header class="masthead">
-    <a class="brand" href="/#home"><b class="mark">am<span>.</span></b> <strong>Ahmed Mahmoud</strong></a>
-    <button class="static-menu-toggle" type="button" data-navigation-toggle aria-expanded="false" aria-controls="main-navigation"><span data-menu-icon aria-hidden="true">☰</span><span data-menu-label>Menu</span></button>
-    <nav id="main-navigation" aria-label="Primary navigation">
-      <a href="/#home">Home</a><a href="/#about">Experience</a><a href="/profile/index.html">Profile</a>
-      <a href="/knowledge/index.html" aria-current="page">Knowledge</a><a href="/documents/Ahmed-Mahmoud-CV.pdf">CV</a>
-      <a href="mailto:ahmed.mahmoud.nl.work@gmail.com">Contact</a>
-    </nav>
-  </header>
+  ${portfolio_header}
   <main class="article-page" id="article" tabindex="-1">
     <nav class="library-breadcrumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/knowledge/index.html">Knowledge</a></li><li><span aria-current="page">${title}</span></li></ol></nav>
     <header class="article-page-header">
@@ -73,11 +65,6 @@
       </div>
     </div>
   </main>
-  <footer class="directory" id="site-footer">
-    <div class="footinner"><div class="footbrand"><a class="brand" href="/#home"><b class="mark">am<span>.</span></b> Ahmed Mahmoud</a><p>Sales Manager · Benelux Markets<br>Miracle Oman · The Hague</p></div>
-      <section><h2>Portfolio</h2><a href="/#about">Career experience</a><a href="/profile/index.html">Professional profile</a><a href="/knowledge/index.html">Knowledge articles</a><a href="/documents/Ahmed-Mahmoud-CV.pdf">Download CV</a></section>
-      <section><h2>Contact</h2><a href="https://www.linkedin.com/in/ahmed-mahmoud-tourism/">LinkedIn</a><a href="mailto:ahmed.mahmoud.nl.work@gmail.com">Email Ahmed</a></section>
-    </div><div class="footlegal"><span>© 2026 Ahmed Mahmoud</span><a href="/privacy/index.html">Privacy</a><a href="#page-top">Back to top ↑</a></div>
-  </footer>
+  ${portfolio_footer}
 </body>
 </html>

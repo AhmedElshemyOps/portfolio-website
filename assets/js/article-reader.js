@@ -2,8 +2,91 @@
 'use strict';
 
 (function setupArticleReader() {
-  const article = document.getElementById('article');
+  const article = document.getElementById('article') || document.querySelector('main');
   if (!article) return;
+  article.id ||= 'article';
+  if (typeof article.hasAttribute === 'function' && !article.hasAttribute('tabindex')) article.tabIndex = -1;
+  article.classList?.add('article-page');
+  const hasSemanticBody = article.querySelector?.('.article-body');
+  if (!hasSemanticBody) article.classList?.add('article-body');
+
+  const articleBody = article.querySelector?.('.article-body') || (article.classList ? article : null);
+  const articleHeader = article.querySelector?.('.article-page-header');
+
+  // Fill missing reader furniture on newer article routes without editing their
+  // saved prose or metadata. Existing routes keep their authored values.
+  if (articleBody) {
+    let utilities = article.querySelector('.reader-utilities');
+    if (!utilities) {
+      utilities = document.createElement('div');
+      utilities.className = 'reader-utilities';
+      utilities.setAttribute('role', 'group');
+      utilities.setAttribute('aria-label', 'Reading preferences');
+      const title = article.querySelector('h1');
+      if (title && articleBody === article) title.after(utilities);
+      else (article.querySelector('.article-reading-column') || articleBody).before(utilities);
+    }
+
+    if (!utilities.querySelector('.reading-time')) {
+      const headerText = articleHeader?.textContent || '';
+      const hasAuthoredTime = /(?:\d+\s*(?:min(?:ute)?s?)\s*(?:estimated\s*)?read|reading\s*time\s*:?\s*\d+)/i.test(headerText);
+      if (!hasAuthoredTime) {
+        const words = articleBody.innerText.trim().split(/\s+/).filter(Boolean).length;
+        const readingTime = document.createElement('span');
+        readingTime.className = 'reading-time';
+        readingTime.textContent = `About ${Math.max(1, Math.ceil(words / 225))} min read`;
+        utilities.prepend(readingTime);
+      }
+    }
+
+    if (!utilities.querySelector('[data-reader-font]') && !utilities.querySelector('[data-text-size]')) {
+      const controls = document.createElement('div'); controls.className = 'reader-font-controls'; controls.setAttribute('role', 'group'); controls.setAttribute('aria-label', 'Article text size');
+      [['decrease','A−','Make article text smaller'],['reset','A','Reset article text size'],['increase','A+','Make article text larger']].forEach(([action,label,description]) => {
+        const button = document.createElement('button'); button.type = 'button'; button.dataset.readerFont = action; button.textContent = label; button.setAttribute('aria-label', description); controls.append(button);
+      });
+      utilities.append(controls);
+    }
+
+    if (!document.querySelector('[data-reading-progress],[data-article-progress]')) {
+      const progress = document.createElement('progress');
+      progress.className = 'reading-progress';
+      progress.max = 100;
+      progress.value = 0;
+      progress.setAttribute('aria-label', 'Article reading progress');
+      progress.dataset.readingProgress = '';
+      document.body.prepend(progress);
+    }
+
+    if (!article.querySelector('[data-reader-toc]')) {
+      const headings = [...articleBody.querySelectorAll('h2')].filter(heading => !heading.closest('.article-finish,.article-purpose,figure,[hidden]'));
+      const usedIds = new Set([...document.querySelectorAll('[id]')].map(node => node.id));
+      headings.forEach(heading => {
+        if (heading.id) return;
+        const base = (heading.textContent || 'article-section').toLowerCase().normalize('NFKD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '') || 'article-section';
+        let id = base; let suffix = 2;
+        while (usedIds.has(id)) id = `${base}-${suffix++}`;
+        heading.id = id; usedIds.add(id);
+      });
+      if (headings.length > 1) {
+        const aside = document.createElement('aside'); aside.className = 'article-toc'; aside.setAttribute('aria-label', 'Article navigation');
+        const details = document.createElement('details'); details.dataset.readerToc = '';
+        const summary = document.createElement('summary'); summary.append(document.createTextNode('On this page '));
+        const count = document.createElement('span'); count.textContent = `${headings.length} sections`; summary.append(count);
+        const nav = document.createElement('nav'); nav.setAttribute('aria-label', 'Table of contents');
+        const list = document.createElement('ol');
+        headings.forEach(heading => {
+          const item = document.createElement('li'); const link = document.createElement('a');
+          link.href = `#${heading.id}`; link.dataset.tocLink = ''; link.textContent = heading.textContent.trim();
+          item.append(link); list.append(item);
+        });
+        nav.append(list); details.append(summary, nav); aside.append(details);
+        if (articleBody === article) {
+          const firstSection = headings[0]?.closest('section') || headings[0];
+          (firstSection || articleBody.lastElementChild).before(aside);
+        } else (article.querySelector('.article-reader-layout') || articleBody).before(aside);
+      }
+    }
+  }
 
   // Preserve the existing controls and event bindings; compact only their container.
   const utilities = document.querySelector('.reader-utilities');
@@ -11,15 +94,28 @@
     const details = document.createElement('details'); details.className = 'reader-preferences';
     const summary = document.createElement('summary'); summary.textContent = 'Reading settings';
     const panel = document.createElement('div'); panel.className = 'reader-preferences-panel';
-    utilities.querySelectorAll('.reader-font-controls,[data-reader-font]:not(.reader-font-controls *),[data-reader-contrast],[data-reader-theme]').forEach(node => panel.append(node));
+    if (!utilities.querySelector('[data-reader-contrast]')) {
+      const contrast = document.createElement('button'); contrast.type = 'button'; contrast.dataset.readerContrast = ''; contrast.textContent = 'High contrast';
+      utilities.append(contrast);
+    }
+    if (!utilities.querySelector('[data-reader-theme]')) {
+      const theme = document.createElement('button'); theme.type = 'button'; theme.dataset.readerTheme = ''; theme.textContent = 'Dark reading';
+      utilities.append(theme);
+    }
+    utilities.querySelectorAll('.reader-font-controls,.reading-text-controls,[data-reader-font]:not(.reader-font-controls *),[data-reader-contrast],[data-reader-theme]').forEach(node => panel.append(node));
     details.append(summary, panel); utilities.prepend(details);
     const compactSettings = window.matchMedia('(max-width:700px)');
-    const sizeSettings = () => { details.open = !compactSettings.matches; };
+    const sizeSettings = () => { if (compactSettings.matches) details.open = false; };
     sizeSettings(); compactSettings.addEventListener?.('change', sizeSettings);
     details.addEventListener('keydown', event => { if (event.key === 'Escape') { details.open = false; summary.focus(); } });
   }
 
+  // Keep reader settings tucked away on initial load. This avoids covering the
+  // article on desktop while preserving the explicit, keyboard-accessible toggle.
+  document.querySelectorAll('.reader-preferences,.reader-options').forEach(details => { details.open = false; });
+
   const body = document.body;
+  body.classList?.add?.('article-reader-page');
   const root = document.documentElement;
   const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
   const mobileToc = window.matchMedia('(max-width: 900px)');

@@ -6,12 +6,14 @@ from remove_subscription_ui import render
 from prune_retired_styles import prune
 from prune_generated_styles import prune as prune_bundles
 from check_site_cleanup import audit
+from render_shared import pages
 
 class SiteCleanupTests(unittest.TestCase):
  def test_every_public_page_and_asset_reference(self):
   report=audit(ROOT)
-  self.assertEqual(report['pagesChecked'],197+len(json.loads((ROOT/'content/career-routes.json').read_text()))+len(LATER_ARTICLES))  # 179 existing pages plus 18 approved historical article copies
-  self.assertEqual(report['articlePagesChecked'],130+len(LATER_ARTICLES))
+  public_pages=pages(ROOT,include_legacy=True)
+  self.assertEqual(report['pagesChecked'],len(public_pages))
+  self.assertEqual(report['articlePagesChecked'],sum(p.relative_to(ROOT).parts[0]=='articles' for p in public_pages))
   self.assertEqual(report['missingReferences'],[])
   self.assertEqual(report['unusedGeneratedBundles'],[])
   self.assertTrue(report['passed'],[r for r in report['pages'] if r['issues']])

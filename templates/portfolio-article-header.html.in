@@ -1,0 +1,18 @@
+<header class="masthead portfolio-article-masthead" id="static-primary-navigation">
+  <a class="brand" href="/" aria-label="Ahmed Mahmoud portfolio home">
+    <b class="mark">am<span>.</span></b>
+    <strong>Ahmed Mahmoud</strong>
+  </a>
+  <button class="static-menu-toggle" type="button" data-navigation-toggle aria-expanded="false" aria-controls="article-primary-navigation" hidden>
+    <span data-menu-icon aria-hidden="true">☰</span>
+    <span data-menu-label>Menu</span>
+  </button>
+  <nav id="article-primary-navigation" aria-label="Primary navigation">
+    <a href="/#home">Home</a>
+    <a href="/#about">Experience</a>
+    <a href="/profile/index.html">Profile</a>
+    <a href="/knowledge/index.html" aria-current="page">Knowledge</a>
+    <a href="/documents/Ahmed-Mahmoud-CV.pdf">CV</a>
+    <a href="/#site-footer">Contact</a>
+  </nav>
+</header>
