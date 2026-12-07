@@ -9,7 +9,7 @@ ROOT=Path(__file__).resolve().parents[1]
 
 def audit(root=ROOT):
     results=[];missing=[];external=set();referenced=set();css_sources=set()
-    for path in pages(root):
+    for path in pages(root, include_legacy=True):
         source=path.read_text();nodes=parse(source).nodes;plain=unpack(source);relative=path.relative_to(root).as_posix();issues=[]
         redirects=[n for n in nodes if n['tag']=='meta' and n['attrs'].get('http-equiv','').lower()=='refresh']
         if not redirects:
@@ -19,7 +19,11 @@ def audit(root=ROOT):
         active_ui=[n for n in nodes if any(c.startswith('newsletter-') or c=='article-newsletter' for c in n['attrs'].get('class','').split()) or 'data-newsletter-form' in n['attrs']]
         if active_ui:issues.append('Subscription UI remains')
         if re.search(r'<script\b[^>]*newsletter\.js|href=["\']/newsletter/|sibforms\.com',source,re.I):issues.append('Subscription link or service remains')
-        expected_footer = 'knowledge-footer' if relative == 'knowledge/index.html' else 'platform-footer'
+        expected_footer = (
+            'knowledge-footer' if relative == 'knowledge/index.html'
+            else 'portfolio-article-footer' if 'portfolio-article' in source[:source.find('<main')]
+            else 'platform-footer'
+        )
         if not redirects and sum(n['tag']=='footer' and expected_footer in n['attrs'].get('class','').split() for n in nodes)!=1:issues.append('Expected one shared footer')
         if relative.startswith('articles/') and sum('article-finish' in n['attrs'].get('class','').split() for n in nodes)!=1:issues.append('Expected one shared article finish')
         counts=collections.Counter(n['attrs'].get('id') for n in nodes if n['attrs'].get('id'))
@@ -60,7 +64,7 @@ def audit(root=ROOT):
     generated=list((root/'assets/css/generated').glob('*.css'))
     # Generated bundles are referenced by rendered HTML, not its unpacked source.
     bundle_refs=set()
-    for path in pages(root):bundle_refs.update(re.findall(r'/assets/css/generated/[^"?]+\.css',path.read_text()))
+    for path in pages(root, include_legacy=True):bundle_refs.update(re.findall(r'/assets/css/generated/[^"?]+\.css',path.read_text()))
     unused=[str(p.relative_to(root)) for p in generated if '/'+p.relative_to(root).as_posix() not in bundle_refs]
     return dict(pagesChecked=len(results),articlePagesChecked=sum(r['page'].startswith('articles/') for r in results),filesInventoried=len(files),fileTypes=dict(sorted(inventory.items())),sourceStylesheetsChecked=len(seen),missingReferences=missing,unusedGeneratedBundles=unused,externalLinks=sorted(external),pages=results,passed=not missing and not unused and all(not r['issues'] for r in results))
 

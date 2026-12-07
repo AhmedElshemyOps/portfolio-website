@@ -25,8 +25,8 @@ def render(source, path, root):
         m = by_id.get(vid)
         status = v['embedStatus']
         if m:
-            figure_id = 'video-' + vid
-            destination = '/' + m['article'] + '#' + figure_id
+            figure_id = m.get('anchor') or ('video-' + vid if m.get('anchor') is not False else '')
+            destination = '/' + m['article'] + ('#' + figure_id if figure_id else '')
             content = '<p class="meta">Read and watch in context</p><p>'+escape(m['rationale'])+'</p><a itemprop="url" class="button" href="'+destination+'">Open the article and video →</a>'
             placement = 'article'
         elif status == 'available':

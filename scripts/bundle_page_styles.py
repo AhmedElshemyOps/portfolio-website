@@ -18,7 +18,8 @@ def pack(source,path,root):
  if len(nodes)<3:return source
  # Shared redesign rules must remain last when individual component renderers
  # rebuild their own CSS references independently of the full-site renderer.
- nodes=sorted(nodes,key=lambda n:(n['attrs']['href'].split('?')[0]=='/assets/css/portfolio-knowledge.css',n['attrs']['href'].split('?')[0]=='/assets/css/calm-design.css'))
+ priority={'/assets/css/calm-design.css':1,'/assets/css/portfolio-knowledge.css':2,'/assets/css/portfolio-article.css':3}
+ nodes=sorted(nodes,key=lambda n:priority.get(n['attrs']['href'].split('?')[0],0))
  seen=set();chunks=[]
  def expand(url):
   relative=url.split('?')[0].lstrip('/');p=root/relative

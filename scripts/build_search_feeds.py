@@ -14,7 +14,8 @@ def build():
  for p in audit_pages(ROOT):
   source=p.read_text();dom=DOM(source).root;md={n.attrs.get('name',n.attrs.get('property','')):n.attrs.get('content','') for n in dom.all('meta')};canonical=next((n.attrs.get('href') for n in dom.all('link') if n.attrs.get('rel')=='canonical'),None)
   expected=BASE+('/' if p==ROOT/'index.html' else '/'+p.relative_to(ROOT).as_posix())
-  if 'noindex' in md.get('robots','').lower() or canonical!=expected or canonical in seen:continue
+  folder_alias = p.name=='index.html' and canonical==expected.removesuffix('index.html')
+  if 'noindex' in md.get('robots','').lower() or (canonical!=expected and not folder_alias) or canonical in seen:continue
   seen.add(canonical)
   nodes,_=schema_nodes(source)
   page_node=next((n for n in nodes if canonical in (n.get('mainEntityOfPage'),n.get('@id'),n.get('url'))),None)

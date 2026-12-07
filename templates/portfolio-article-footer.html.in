@@ -1,0 +1,25 @@
+<footer class="directory portfolio-article-footer" id="site-footer">
+  <div class="footinner">
+    <div class="footbrand">
+      <a class="brand" href="/" aria-label="Ahmed Mahmoud home"><b class="mark">am<span>.</span></b> Ahmed Mahmoud</a>
+      <p>Sales Manager · Benelux Markets<br>Miracle Oman · The Hague</p>
+    </div>
+    <section aria-label="Portfolio links">
+      <h2>Portfolio</h2>
+      <a href="/#about">Career experience</a>
+      <a href="/profile/index.html">Professional profile</a>
+      <a href="/knowledge/index.html">Knowledge articles</a>
+      <a href="/documents/Ahmed-Mahmoud-CV.pdf">Download CV</a>
+    </section>
+    <section aria-label="Contact links">
+      <h2>Contact</h2>
+      <a href="https://www.linkedin.com/in/ahmed-mahmoud-tourism/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      <a href="mailto:ahmed.mahmoud.nl.work@gmail.com">Email Ahmed</a>
+    </section>
+  </div>
+  <div class="footlegal">
+    <span>© 2026 Ahmed Mahmoud</span>
+    <a href="/privacy/index.html">Privacy</a>
+    <a href="#page-top">Back to top ↑</a>
+  </div>
+</footer>

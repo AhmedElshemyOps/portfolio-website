@@ -7,7 +7,7 @@ import subprocess
 from historical_inventory import LATER_ARTICLES
 
 ROOT = Path(__file__).resolve().parents[1]
-PRODUCTION = '753c3a0cc6e2235201e939b840973911725dc00c'
+PRODUCTION = '4a6b75612ef33cfc194f9b935d47093a805f0853'
 VIDEO_AUDIT = 'e68a59f31de2245a6a08c206e9102e6484ee2ab4'
 AUDIT_ADDITIONS = {
     'articles/article-abu-dhabi-mice-movement-control-room/index.html': 'bfQ-9PctjKA',

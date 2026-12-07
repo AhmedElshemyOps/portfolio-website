@@ -125,6 +125,8 @@ def page(meta,text):
         marker=MARKER, topic=e(meta['topic']), minutes=minutes,
         published=e(meta['published']), updated=e(meta['updated']), toc=toc, body=body,
         series_banner=series_banner, video_module=video_module, related_articles=related_articles,
+        portfolio_header=(ROOT / 'templates/portfolio-article-header.html.in').read_text(encoding='utf-8').strip(),
+        portfolio_footer=(ROOT / 'templates/portfolio-article-footer.html.in').read_text(encoding='utf-8').strip(),
     )
     return html, dict(id=meta['slug'],title=meta['title'],url=url,description=meta['description'],category=meta['topic'],pillar=meta['topic'],series=meta.get('series',meta['topic']),type='Article',contentType='Field guide',readingTime=minutes,wordCount=len(text.split()),headings=[x[1] for x in headings],tags=meta.get('tags',[]),learningPaths=[],updated=meta['updated'])
 
