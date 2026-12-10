@@ -289,3 +289,26 @@ html:has(body.article-reader-page),body.article-reader-page{max-width:100%;overf
 .portfolio-article:not(.article-reader-page) .masthead-link{display:none}
 @media(max-width:850px){.portfolio-article.article-reader-page .article-reader-layout{display:flex;flex-direction:column;gap:1rem;padding:1rem 3% 3rem}.portfolio-article.article-reader-page .article-reading-column{order:1;width:100%;max-width:none}.portfolio-article.article-reader-page .article-toc{order:0;position:static;width:100%;max-height:none;margin:0;padding:0;border:0}.portfolio-article .portfolio-article-footer .footinner{grid-template-columns:repeat(2,minmax(0,1fr));gap:1.25rem}.portfolio-article .portfolio-article-footer .footbrand{grid-column:1/-1}}
 @media(max-width:560px){.portfolio-article.article-reader-page .article-page-header{width:calc(100% - 1.15rem);margin:1rem auto;padding:1rem;border-radius:14px}.portfolio-article.article-reader-page .article-page-header h1{font-size:clamp(1.9rem,8vw,2.7rem)}.portfolio-article.article-reader-page .article-reader-layout{padding-inline:.6rem}.portfolio-article .portfolio-article-footer{width:calc(100% - 1rem);padding:1.25rem 1rem .75rem}.portfolio-article .portfolio-article-footer .footinner{grid-template-columns:minmax(0,1fr);gap:1rem}.portfolio-article .portfolio-article-footer .footbrand{grid-column:auto}.portfolio-article .portfolio-article-footer .footlegal{display:grid;grid-template-columns:1fr 1fr}.portfolio-article:not(.article-reader-page) main{width:calc(100% - 1rem);margin:1rem auto 3rem;padding:1rem;border-radius:14px}}
+
+/* Let article pages use the browser width while keeping reading text measured. */
+.portfolio-article.article-reader-page main.article-page{width:min(2200px,calc(100% - clamp(40px,5vw,120px)));max-width:none}
+.portfolio-article.article-reader-page .article-page-header,.portfolio-article.article-reader-page .series-hero,.portfolio-article.article-reader-page .series-label{width:min(1800px,94%);max-width:1800px}
+.portfolio-article.article-reader-page .article-reader-layout{width:min(1900px,100%);max-width:1900px}
+.portfolio-article.article-reader-page .article-reading-column{min-width:0;width:100%;max-width:1280px}
+.portfolio-article.article-reader-page .article-body{width:100%;max-width:none}
+.portfolio-article.article-reader-page .article-body>*{max-width:100%}
+.portfolio-article.article-reader-page .article-body :is(p,li){max-width:78ch}
+.portfolio-article.article-reader-page .article-video{scroll-margin-top:100px}
+
+@media(max-width:700px){
+  .portfolio-article.article-reader-page .series-banner{display:grid;grid-template-columns:minmax(0,1fr);align-items:start;padding:16px}
+  .portfolio-article.article-reader-page .series-banner-art{display:none}
+  .portfolio-article.article-reader-page .series-banner-copy,
+  .portfolio-article.article-reader-page .series-banner--b .series-banner-copy,
+  .portfolio-article.article-reader-page .series-banner--c .series-banner-copy{position:static;width:100%;height:auto;min-width:0;max-width:none;padding:0;background:none;gap:8px}
+  .portfolio-article.article-reader-page .series-banner h1{width:100%;max-width:28ch;font-size:clamp(1.7rem,7vw,2.4rem);line-height:1.15;overflow-wrap:normal;word-break:normal}
+}
+
+@media(max-width:620px){
+  .portfolio-article.article-reader-page main.article-page{width:calc(100% - 1rem)}
+}

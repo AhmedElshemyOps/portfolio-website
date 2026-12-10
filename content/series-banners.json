@@ -1382,7 +1382,17 @@
       "series": "North Sea to Gulf: Benelux–Gulf Market Intelligence",
       "number": 1,
       "kind": "Article",
-      "total": 1
+      "total": 2
+    },
+    {
+      "url": "/articles/netherlands-outbound-travel-market-scorecard/index.html",
+      "title": "The Netherlands Outbound Travel Market: A Repeatable Scorecard",
+      "design": "north-sea-to-gulf",
+      "option": "B",
+      "series": "North Sea to Gulf: Benelux–Gulf Market Intelligence",
+      "number": 2,
+      "kind": "Article",
+      "total": 2
     }
   ]
 }
