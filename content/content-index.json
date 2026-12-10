@@ -2742,8 +2742,31 @@
       "seriesId": "north-sea-to-gulf",
       "seriesPosition": 1,
       "relatedArticles": [
+        "/articles/netherlands-outbound-travel-market-scorecard/index.html",
         "/articles/article-air-connectivity-dmc-market-intelligence/index.html",
         "/articles/amsterdam-product-discovery-02-competitive-landscape/index.html"
+      ]
+    },
+    {
+      "title": "The Netherlands Outbound Travel Market: A Repeatable Scorecard",
+      "slug": "netherlands-outbound-travel-market-scorecard",
+      "category": "Product Strategy & Development",
+      "summary": "Part 2 of North Sea to Gulf: a source-led 2025 profile of Dutch outbound travel, with comparable KPIs for demand, seasonality, channels, air access and destination risk.",
+      "canonical": "https://ahmedqualityops.com/articles/netherlands-outbound-travel-market-scorecard/index.html",
+      "readingMinutes": 7,
+      "primaryCategory": "Product Strategy & Development",
+      "subcategory": "Market Intelligence & Research",
+      "tags": [
+        "Benelux",
+        "Outbound travel",
+        "Oman",
+        "Gulf markets",
+        "Market intelligence"
+      ],
+      "seriesId": "north-sea-to-gulf",
+      "seriesPosition": 2,
+      "relatedArticles": [
+        "/articles/benelux-outbound-travel-market/index.html"
       ]
     }
   ],

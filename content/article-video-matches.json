@@ -7,7 +7,7 @@
     "afterParagraph": "Do not call every non-guest-facing task waste. Safety checks, record controls, supplier confirmation, and contingency may be necessary; challenge how they are designed and whether duplication adds value.",
     "rationale": "A cruise-dispatch example distinguishes avoidable work from required safety and service controls.",
     "evidence": "Public video description and article text; captions unavailable.",
-    "reviewedOn": "2026-10-27",
+    "reviewedOn": "2026-12-10",
     "videoFormat": "long"
   },
   {
@@ -18,7 +18,7 @@
     "afterParagraph": "AI can be useful when many arrivals cluster around the same time. Provide an arrival manifest stripped to the minimum necessary fields, historical processing assumptions approved by the property, desk staffing, known group/VIP activity and room-readiness status.",
     "rationale": "A hotel check-in example shows how to identify capacity constraints and test changes to the queue.",
     "evidence": "Public video description and article text; captions unavailable.",
-    "reviewedOn": "2026-10-27",
+    "reviewedOn": "2026-12-10",
     "videoFormat": "long"
   },
   {
@@ -29,7 +29,7 @@
     "afterParagraph": "Create a charter with business and guest impact, process boundary, defect, CTQ, baseline, goal, scope, team, authority, risk, and timing. Avoid solutions in the problem statement.",
     "rationale": "An illustrative airport-transfer case follows a bounded waiting-time problem through DMAIC.",
     "evidence": "Public video description and article text; captions unavailable.",
-    "reviewedOn": "2026-10-27",
+    "reviewedOn": "2026-12-10",
     "videoFormat": "long"
   },
   {
@@ -40,7 +40,7 @@
     "afterParagraph": "Every controlled item needs an authoritative location. It may be a document-management system, quality platform, secured intranet, controlled repository, or a well-designed business system. The platform matters less than the control outcomes:",
     "rationale": "A DMC product-team example applies 5S to approved information, duplicate files and routine review.",
     "evidence": "Public video description and article text; captions unavailable.",
-    "reviewedOn": "2026-10-27",
+    "reviewedOn": "2026-12-10",
     "videoFormat": "long"
   },
   {
@@ -51,7 +51,7 @@
     "afterParagraph": "Check whether the condition was present, whether it logically precedes the failure, whether it explains the pattern, and whether changing it alters performance without unacceptable side effects.",
     "rationale": "This hospitality lesson connects evidence-based cause verification with corrective and preventive action.",
     "evidence": "Public video description and article text; captions unavailable.",
-    "reviewedOn": "2026-10-27",
+    "reviewedOn": "2026-12-10",
     "videoFormat": "long"
   },
   {
@@ -62,7 +62,7 @@
     "afterParagraph": "Use short awareness for low-impact changes, demonstration and practice for task changes, simulation for decisions and exceptions, and coached live performance where context matters.",
     "rationale": "A tour-guide example demonstrates shadowing, teach-back and supervised practice.",
     "evidence": "Public video description and article text; captions unavailable.",
-    "reviewedOn": "2026-10-27",
+    "reviewedOn": "2026-12-10",
     "videoFormat": "short"
   },
   {
@@ -73,7 +73,7 @@
     "afterParagraph": "Responsible is the role doing or coordinating the work. Accountable is the role answerable for the result and approval. Consulted roles provide input before action; informed roles receive relevant information after or during the event. A RACI row should describe an outcome or meaningful activity. If rows are every mouse click, the matrix becomes unreadable; if a row says only ‘operations’, it is too broad to expose ownership. Accountability does not automatically grant unlimited authority. A duty manager may own service recovery while needing commercial approval above a defined additional-cost threshold. Communication responsibility is separate from decision authority. One manager may approve the alternative coach while an assigned guest-facing role communicates the verified plan using the approved message.",
     "rationale": "An excursion pickup change illustrates responsible, accountable, consulted and informed roles.",
     "evidence": "Public video description and article text; captions unavailable.",
-    "reviewedOn": "2026-10-27",
+    "reviewedOn": "2026-12-10",
     "videoFormat": "short"
   },
   {
@@ -84,7 +84,7 @@
     "afterParagraph": "Prompt 125 facilitates a fishbone session.",
     "rationale": "A DMC itinerary example shows why fishbone categories generate hypotheses that still need verification.",
     "evidence": "Public video description and article text; captions unavailable.",
-    "reviewedOn": "2026-10-27",
+    "reviewedOn": "2026-12-10",
     "videoFormat": "short"
   },
   {
@@ -95,7 +95,7 @@
     "afterParagraph": "Every template in this playbook follows one memorable structure. The aim is not to make prompts longer for their own sake. It is to place the information, controls and approval points that a tourism professional needs in the right order.",
     "rationale": "This walkthrough explains the six TRAVEL checks and applies them to an itinerary prompt.",
     "evidence": "Public video description and article text; captions unavailable.",
-    "reviewedOn": "2026-10-27",
+    "reviewedOn": "2026-12-10",
     "videoFormat": "short"
   },
   {
@@ -106,7 +106,7 @@
     "afterParagraph": "A control chart requires a stable repeated process and enough sequential observations to estimate meaningful control limits. The planned six paid pilot departures are not automatically sufficient.",
     "rationale": "A DMC departure-delay example distinguishes control limits, targets and signals that warrant investigation.",
     "evidence": "Public video description and article text; captions unavailable.",
-    "reviewedOn": "2026-10-27",
+    "reviewedOn": "2026-12-10",
     "videoFormat": "short"
   },
   {
@@ -117,7 +117,7 @@
     "afterParagraph": "For every indicator define purpose, formula, numerator, denominator, inclusions, exclusions, unit, source, owner, refresh, segmentation, target, thresholds, and required action.",
     "rationale": "A DMC example explains why a KPI needs a goal, denominator, period and context.",
     "evidence": "Public video description and article text; captions unavailable.",
-    "reviewedOn": "2026-10-27",
+    "reviewedOn": "2026-12-10",
     "videoFormat": "short"
   },
   {
@@ -128,7 +128,7 @@
     "afterParagraph": "Show who sends what, when, through which channel, with what quality, and how the receiver knows it is ready. Tourism flow is often constrained by information before a vehicle or guide moves.",
     "rationale": "A hotel check-in example introduces value stream mapping across the guest journey.",
     "evidence": "Public video description and article text; captions unavailable.",
-    "reviewedOn": "2026-10-27",
+    "reviewedOn": "2026-12-10",
     "videoFormat": "short"
   },
   {
@@ -139,18 +139,18 @@
     "afterParagraph": "Go to the real operating environment and follow actual service references. Record queues, re-entry, searching, clarifications, batching, handoffs, defects, interruptions, and unofficial workarounds.",
     "rationale": "A walking-tour example shows how observation at the place of work can guide a small improvement test.",
     "evidence": "Public video description and article text; captions unavailable.",
-    "reviewedOn": "2026-10-27",
+    "reviewedOn": "2026-12-10",
     "videoFormat": "short"
   },
   {
     "videoId": "PiZttt_ugaI",
-    "title": "Why Your Hotel Team Is Always Stressed #Lean #HotelManagement #Operations",
+    "title": "Why Is Your Hotel Team So Stressed? The 3 Ms of Lean",
     "article": "articles/lean-thinking-tourism-operations/index.html",
     "section": "Find mura and muri",
     "afterParagraph": "Overlay demand by time, route, client, service type, and change rate with staffing, decision authority, supplier capacity, and system workload. Many visible delays are consequences of unevenness and overburden.",
     "rationale": "A hotel check-in example connects waste, uneven demand and overburden without blaming staff.",
     "evidence": "Public video description and article text; captions unavailable.",
-    "reviewedOn": "2026-10-27",
+    "reviewedOn": "2026-12-10",
     "videoFormat": "short"
   },
   {
@@ -161,7 +161,7 @@
     "afterParagraph": "The person who sees the exception needs immediate actions within their competence and authority. These may include protecting the guest, stopping an unsafe action, checking the current operating source, separating verified facts from assumptions, preserving contact, and notifying the control role.",
     "rationale": "An airport-transfer Andon example connects a visible abnormality with a response owner and escalation path.",
     "evidence": "Public video description and article text; captions unavailable.",
-    "reviewedOn": "2026-10-27",
+    "reviewedOn": "2026-12-10",
     "videoFormat": "short"
   },
   {
@@ -172,18 +172,18 @@
     "afterParagraph": "Does the design control what external parties need to know, provide, acknowledge, decide, and record without exposing them to contradictory instructions? Walk through the visible guest experience and ask a partner to demonstrate the handoff in their own words.",
     "rationale": "A booking can satisfy recorded requirements while the actual route still fails the traveller’s intended need; this illustrative accessibility example makes the distinction concrete.",
     "evidence": "Public video description and article paragraph; not a full transcript audit.",
-    "reviewedOn": "2026-10-28",
+    "reviewedOn": "2026-12-10",
     "videoFormat": "short"
   },
   {
     "videoId": "RkXz9VNLdEc",
-    "title": "Ho Ren So DMC Excursion Communication Short",
+    "title": "Tour Pickup Changed? How Guides Communicate with Ho-Ren-So",
     "article": "articles/sop-exception-escalation-management/index.html",
     "section": "Communication during exceptions",
     "afterParagraph": "A useful guest update usually acknowledges the situation, states what is known without speculation, explains the action under way, gives a realistic next update, and provides a way to obtain help. It should not expose another guest’s information, assign blame before facts are established, or promise an outcome outside the communicator’s authority.",
     "rationale": "An illustrative excursion road closure shows reporting confirmed facts, informing affected teams, consulting within decision rights and closing the loop with one approved update.",
     "evidence": "Public video description and article paragraph; not a full transcript audit.",
-    "reviewedOn": "2026-10-28",
+    "reviewedOn": "2026-12-10",
     "videoFormat": "short"
   },
   {
@@ -194,7 +194,7 @@
     "afterParagraph": "Who sponsors the project? Who owns the process? Who provides subject-matter expertise? Who reviews statistics? Who validates financial benefits?",
     "rationale": "An illustrative hotel check-in case distinguishes process expertise from DMAIC facilitation and shows why both are needed when assigning improvement roles.",
     "evidence": "Public description and exact article paragraph; illustrative cross-context explanations are labelled. No full transcript audit.",
-    "reviewedOn": "2026-10-28",
+    "reviewedOn": "2026-12-10",
     "videoFormat": "short"
   },
   {
@@ -205,7 +205,7 @@
     "afterParagraph": "Select a small balanced set. For each measure define purpose, formula or classification rule, numerator and denominator where applicable, source, owner, refresh, segmentation, target, response threshold, and known limitations. A measure without an action route becomes reporting overhead.",
     "rationale": "This illustrative DMC example shows why a successful booking-volume KPI still needs contribution, cash, refund and guest-quality counter-measures.",
     "evidence": "Public description and exact article paragraph; illustrative cross-context explanations are labelled. No full transcript audit.",
-    "reviewedOn": "2026-10-28",
+    "reviewedOn": "2026-12-10",
     "videoFormat": "short"
   },
   {
@@ -216,7 +216,7 @@
     "afterParagraph": "Frameworks operate at different levels. ITIL contributes service and value-system thinking; PMP contributes temporary change delivery; Lean contributes flow, waste, and learning; Six Sigma contributes operational definitions, measurement, analysis, and control. The SOP remains the organization's tailored control. Integration should remove gaps, not create a giant template. Each stage produces only the evidence needed for the next decision and the eventual controlled process pack. Simple, low-risk work should use a proportionate version of the lifecycle. The lifecycle is iterative. Measurement, audit, incidents, user feedback, supplier performance, and changed conditions can return the team to value, mapping, risk, causes, or design. A published SOP is a controlled hypothesis about reliable work, not the final truth. Governance connects the stages through ownership, decisions, versions, evidence, and traceability. Without one accountable process owner and defined approval authority, integration becomes a collection of workshops with no controlled outcome.",
     "rationale": "A hotel check-in example explains the Lean contribution to this integrated model: understand guest value and improve flow before removing work.",
     "evidence": "Public description and exact article paragraph; illustrative cross-context explanations are labelled. No full transcript audit.",
-    "reviewedOn": "2026-10-28",
+    "reviewedOn": "2026-12-10",
     "videoFormat": "short"
   },
   {
@@ -227,7 +227,7 @@
     "afterParagraph": "Improve: redesign the input fields, verification checkpoint, authority rule, handover or SOP.",
     "rationale": "This tour-booking example demonstrates mistake-proofing with required fields, date checks and guest confirmation, complementing the reservation input and verification controls described here.",
     "evidence": "Public description and exact article paragraph; illustrative cross-context explanations are labelled. No full transcript audit.",
-    "reviewedOn": "2026-10-28",
+    "reviewedOn": "2026-12-10",
     "videoFormat": "short"
   },
   {
@@ -238,7 +238,7 @@
     "afterParagraph": "Tourism operations need metrics that connect fleet performance to guest experience.",
     "rationale": "A companion DMC fleet example separates availability, performance and first-pass quality losses. Its adapted OEE calculation is illustrative, requires comparable route-normalized cycles and is not a benchmark or driver-ranking score.",
     "evidence": "Public description and exact article paragraph; illustrative cross-context explanations are labelled. No full transcript audit.",
-    "reviewedOn": "2026-10-28",
+    "reviewedOn": "2026-12-10",
     "videoFormat": "short"
   },
   {
@@ -249,7 +249,7 @@
     "afterParagraph": "The exact staffing level depends on flight concentration, guest profile, airport arrangements, language requirements and the number of simultaneous movements.",
     "rationale": "An airport-transfer example explains workload leveling through driver and vehicle readiness around expected flight peaks. Flight arrivals themselves are not controllable; service and safety remain the constraints.",
     "evidence": "Public description and exact article paragraph; illustrative cross-context explanations are labelled. No full transcript audit.",
-    "reviewedOn": "2026-10-28",
+    "reviewedOn": "2026-12-10",
     "videoFormat": "short"
   },
   {
@@ -260,29 +260,29 @@
     "afterParagraph": "Instead, you level the eligible preparation work surrounding those events.",
     "rationale": "This DMC example explains workload volume and mix leveling beside the article's Heijunka explanation.",
     "evidence": "Existing public article embed; placement and title read from repository HTML and inventory.",
-    "reviewedOn": "2026-11-09",
+    "reviewedOn": "2026-12-10",
     "videoFormat": "short"
   },
   {
     "videoId": "XvlukNHgkT8",
-    "title": "Yamazumi Chart Explained | Balance Work in a DMC Excursion Team",
+    "title": "Yamazumi Chart Explained | Balance Work in a DMC Excursion Team #processimprovement #improvement",
     "article": "articles/heijunka-tourism-operations/index.html",
     "section": "Heijunka is not Yamazumi",
     "afterParagraph": "The strongest improvement may use both tools together.",
     "rationale": "The DMC Yamazumi lesson supports the article's explanation of how workload balancing and work leveling complement each other.",
     "evidence": "Existing public article embed; placement and title read from repository HTML.",
-    "reviewedOn": "2026-11-09",
+    "reviewedOn": "2026-12-10",
     "videoFormat": "short"
   },
   {
     "videoId": "XvlukNHgkT8",
-    "title": "Yamazumi Chart Explained | Balance Work in a DMC Excursion Team",
+    "title": "Yamazumi Chart Explained | Balance Work in a DMC Excursion Team #processimprovement #improvement",
     "article": "articles/yamazumi-chart-tourism-operations/index.html",
     "section": "Watch the Yamazumi lesson",
     "afterParagraph": "For the DMC example, the line is a 55-minute workload planning limit within a 60-minute preparation window, with five minutes reserved for minor disruptions. It is not takt time.",
     "rationale": "The video introduces the same stacked chart, workload limit and DMC excursion-team example explained in this article.",
     "evidence": "Existing public article embed; placement and title read from repository HTML.",
-    "reviewedOn": "2026-11-09",
+    "reviewedOn": "2026-12-10",
     "videoFormat": "short"
   },
   {
@@ -293,7 +293,7 @@
     "afterParagraph": "The purpose of analysis is to distinguish preventable variation from genuine demand.",
     "rationale": "This tourism waste lesson accompanies the article's discussion of Muda and the interaction between waste, unevenness and overburden.",
     "evidence": "Existing public article embed; placement and title read from repository HTML.",
-    "reviewedOn": "2026-11-09",
+    "reviewedOn": "2026-12-10",
     "videoFormat": "long"
   },
   {
@@ -304,29 +304,29 @@
     "afterParagraph": "The delegates must be divided into smaller, visible and manageable movement cells.",
     "rationale": "A cruise shore-excursion example shows how to think about system-wide dispatch pace for a large group; its rate is not an individual service-speed target.",
     "evidence": "Public video description and article paragraph; the example is a related group-movement application.",
-    "reviewedOn": "2026-11-09",
+    "reviewedOn": "2026-12-10",
     "videoFormat": "long"
   },
   {
     "videoId": "De_ZCkC9cGk",
-    "title": "Why your departments are clashing (and how to stop it) 🛑 #management #leadership #team",
+    "title": "Hoshin Kanri Explained: How to Align Teams Around One Goal",
     "article": "articles/tourism-operational-excellence-management-system/index.html",
     "section": "Connect strategy to operational capability",
     "afterParagraph": "A management system connects purpose, customer and stakeholder value, leadership, governance, processes, people, partners, information, technology, risk, documented controls, evidence, measurement, assurance, and improvement. Documents are one enabling layer, not the system itself. Maturity is capability demonstrated in operation, not a score based on self-description. Evidence should show deployment across shifts, services, locations, and partners; stable results; learning; integration; and leadership decisions—not merely the existence of policies. Integration means that strategy, customer promises, risk, capacity, supplier governance, SOPs, competence, dashboards, audits, CAPA, and investment decisions use consistent definitions and feedback. Parallel initiatives create reporting activity without operational coherence. Excellence is contextual. A small specialist operator and a multi-destination DMC need different scale, technology, and governance, but both can create clear ownership, proportionate control, honest evidence, and systematic learning.",
     "rationale": "The Hoshin Kanri lesson explains how to align organizational priorities with daily team actions, matching the article's strategy-to-capability connection.",
     "evidence": "Public video description and article paragraph; no full transcript audit.",
-    "reviewedOn": "2026-11-09",
+    "reviewedOn": "2026-12-10",
     "videoFormat": "short"
   },
   {
     "videoId": "AA676Jb4ORs",
-    "title": "What Do Lean Six Sigma Belts Actually Do? A 60-Second #leansixsigmatraining #leansixsigma #sixsigma",
+    "title": "What Do Lean Six Sigma Belts Actually Do? A 60-Second  #leansixsigmatraining #leansixsigma #sixsigma",
     "article": "articles/hotel-lean-six-sigma-ai-toolkit/index.html",
     "section": "The Lean Six Sigma HOTEL model",
     "afterParagraph": "Who sponsors the project? Who owns the process? Who provides subject-matter expertise? Who reviews statistics? Who validates financial benefits?",
     "rationale": "This overview of typical belt roles supports the article's project-team role questions; responsibilities and certification rules vary by organization.",
     "evidence": "Public video description and article paragraph; no full transcript audit.",
-    "reviewedOn": "2026-11-09",
+    "reviewedOn": "2026-12-10",
     "videoFormat": "short"
   },
   {
@@ -335,7 +335,9 @@
     "afterParagraph": "A large ship can contain many facilities while individual cabins remain compact. This short video introduces the relationship between passenger space and the broader ship experience.",
     "rationale": "This video adds a practical example to the cruise industry guide.",
     "anchor": false,
-    "title": "Ahmed Quality Ops: Cruise Ships Are Huge But Your Room Is Tiny"
+    "title": "Cruise Ships Are Huge But Your Room Is Tiny #cruise #shorts",
+    "videoFormat": "short",
+    "reviewedOn": "2026-12-10"
   },
   {
     "videoId": "lhQyORsaaTQ",
@@ -343,7 +345,9 @@
     "afterParagraph": "This short video uses an airport-transfer situation to explain how a visible signal can help a team recognize that something needs attention.",
     "rationale": "This video adds a practical example to the cruise industry guide.",
     "anchor": false,
-    "title": "Ahmed Quality Ops — Andon explained with an airport transfer example"
+    "title": "Andon Explained in 60 Seconds | Airport Transfer Example | Lean Management #lean #processimprovement",
+    "videoFormat": "short",
+    "reviewedOn": "2026-12-10"
   },
   {
     "videoId": "jrqUFNnN6bA",
@@ -351,7 +355,9 @@
     "afterParagraph": "A second short introduces the idea that arrivals do not always occur at a smooth, predictable rate. This is useful when comparing flight arrivals with concentrated cruise passenger movements.",
     "rationale": "This video adds a practical example to the cruise industry guide.",
     "anchor": false,
-    "title": "Ahmed Quality Ops — Heijunka and airport transfers"
+    "title": "Heijunka Explained in 60 Seconds | Airport Transfer Example | Lean Management",
+    "videoFormat": "short",
+    "reviewedOn": "2026-12-10"
   },
   {
     "videoId": "phsesJAr_qw",
@@ -359,15 +365,19 @@
     "afterParagraph": "The following video introduces a quality-improvement example involving airport waits. Here it is included to help readers think about the guest's journey, not to prescribe a cruise-port procedure.",
     "rationale": "This video adds a practical example to the cruise industry guide.",
     "anchor": false,
-    "title": "Ahmed Quality Ops — Can DMAIC fix long airport waits?"
+    "title": "Can DMAIC Fix Long Airport Waits? A Real Lean Six Sigma Walkthrough",
+    "videoFormat": "long",
+    "reviewedOn": "2026-12-10"
   },
   {
     "videoId": "SZKuLD7A3HE",
     "article": "articles/understanding-cruise-lines/index.html",
-    "afterParagraph": "Expedition cruises focus on exploration, wildlife, landscapes or remote destinations. Their products can involve specialist guides and activities, subject to weather, environmental rules and local restrictions. They should not be confused with conventional city-focused cruises merely because both involve ships.",
-    "rationale": "This video adds a practical example to the cruise industry guide.",
+    "afterParagraph": "River cruises travel along inland waterways, such as the Rhine, Danube, Seine or Douro. They commonly emphasize scenery, historic towns and cultural experiences. River ships are generally smaller than major ocean resort ships, and the itinerary may include frequent stops close to town centers. This is not a universal guarantee: docking locations, excursion arrangements and access vary.",
+    "rationale": "Explains the river-cruise product described in this paragraph.",
     "anchor": false,
-    "title": "Ahmed Quality Ops: Why Your Next Cruise Should Be on a River"
+    "title": "Why Your Next Cruise Should Be on a River #rivercruise #travel #shorts",
+    "videoFormat": "short",
+    "reviewedOn": "2026-12-10"
   },
   {
     "videoId": "VW7ijf8-cvs",
@@ -375,7 +385,9 @@
     "afterParagraph": "The port visit is one part of a wider voyage. A ship may need to continue toward its next destination according to its planned schedule. Local conditions, navigation and port arrangements also matter. Passengers therefore need to follow the actual return instructions communicated for their sailing, not calculate their own deadline from a public departure time.",
     "rationale": "This video adds a practical example to the cruise industry guide.",
     "anchor": false,
-    "title": "Ahmed Quality Ops: Why Do Cruise Ships Leave Port So Early"
+    "title": "Why Do Cruise Ships Leave Port So Early?",
+    "videoFormat": "short",
+    "reviewedOn": "2026-12-10"
   },
   {
     "videoId": "ZYRvaGlz2EM",
@@ -383,7 +395,9 @@
     "afterParagraph": "A local provider should describe what is included, where the experience begins and ends, its duration, accessibility information and relevant booking conditions. The traveler should not assume that every independent tour includes a guarantee about ship departure.",
     "rationale": "This video adds a practical example to the cruise industry guide.",
     "anchor": false,
-    "title": "Ahmed Quality Ops: How Do Cruise Ships Know Every Passenger Is Back"
+    "title": "How Do Cruise Ships Know Every Passenger Is Back ?",
+    "videoFormat": "short",
+    "reviewedOn": "2026-12-10"
   },
   {
     "videoId": "oUwFDR8AaZw",
@@ -391,7 +405,9 @@
     "afterParagraph": "Passport procedures depend on itinerary, nationality, destination and applicable requirements. Some voyages may involve collecting or holding travel documents for particular processes, while others do not. Guests should follow the instructions issued for their own sailing and check requirements in advance.",
     "rationale": "This video adds a practical example to the cruise industry guide.",
     "anchor": false,
-    "title": "Ahmed Quality Ops: Why Do Cruise Ships Keep Your Passport"
+    "title": "Why Do Cruise Ships Keep Your Passport? Cruise Secrets Explained",
+    "videoFormat": "short",
+    "reviewedOn": "2026-12-10"
   },
   {
     "videoId": "GG6StzBkyZI",
@@ -399,7 +415,9 @@
     "afterParagraph": "Cruise ships have rules and security procedures, and serious incidents may involve designated shipboard authorities and law-enforcement processes. The existence of a security holding space should not be sensationalized or treated as identical across all ships.",
     "rationale": "This video adds a practical example to the cruise industry guide.",
     "anchor": false,
-    "title": "Ahmed Quality Ops: Why Do Cruise Ships Have a Jail Onboard"
+    "title": "Why Do Cruise Ships Have a Jail Onboard?",
+    "videoFormat": "short",
+    "reviewedOn": "2026-12-10"
   },
   {
     "videoId": "xXhOwLpVSDk",
@@ -407,6 +425,283 @@
     "afterParagraph": "Guests may wonder how laundry, towels, meals and waste are handled on a large ship. Those subjects reveal the scale of the onboard hospitality environment, but they deserve their own detailed lessons. In this introductory article, they serve as a preview of what the series will explain next.",
     "rationale": "This video adds a practical example to the cruise industry guide.",
     "anchor": false,
-    "title": "Ahmed Quality Ops: What Happens to Your Towel After a Cruise Ship Pool Day"
+    "title": "What Happens to Your Towel After a Cruise Ship Pool Day #CruiseSecrets #BehindTheScenes",
+    "videoFormat": "short",
+    "reviewedOn": "2026-12-10"
+  },
+  {
+    "videoId": "wTUN348vKoo",
+    "title": "Would You Trust AI to Set Your Tour Prices? Watch This First!",
+    "article": "articles/tourism-sales-quotation-ai-prompts/index.html",
+    "section": "Tour pricing with AI",
+    "afterParagraph": "An AI-assisted quotation can create commercial risk if rates, tax, margin, terms or commitments are invented or unchecked.",
+    "rationale": "Shows how AI-supported tour pricing needs approved commercial inputs, verification and human approval.",
+    "evidence": "Public video description and player metadata checked 2026-12-10; article paragraph reviewed.",
+    "reviewedOn": "2026-12-10",
+    "videoFormat": "long"
+  },
+  {
+    "videoId": "n5RQoqt_TOA",
+    "title": "Your tour is FULLY BOOKED… but you're STILL losing money!",
+    "article": "articles/article-participant-estimation-break-even-risk/index.html",
+    "section": "Capacity and profit",
+    "afterParagraph": "A common mistake is assuming that more guests always means more profit. This is not always true. More guests can increase revenue, but they can also increase variable costs, require a larger vehicle and create more operational complexity. At the same time, fewer guests can make fixed costs heavy and reduce the profit per tour.",
+    "rationale": "Shows why a fully booked tour can still lose money when its capacity and cost structure do not align.",
+    "evidence": "Public video description and player metadata checked 2026-12-10; article paragraph reviewed.",
+    "reviewedOn": "2026-12-10",
+    "videoFormat": "short"
+  },
+  {
+    "videoId": "Qlg7Wsa6jtg",
+    "title": "How Many Guests Before Your Tour Makes Money",
+    "article": "articles/article-participant-estimation-break-even-risk/index.html",
+    "section": "Break-even",
+    "afterParagraph": "Break-even is the point where the tour covers its cost but does not yet make profit. In simple terms, it is the minimum revenue needed so the company does not lose money.",
+    "rationale": "Illustrates the break-even definition with a concrete guest-count calculation.",
+    "evidence": "Public video description and player metadata checked 2026-12-10; article paragraph reviewed.",
+    "reviewedOn": "2026-12-10",
+    "videoFormat": "short"
+  },
+  {
+    "videoId": "RhNvGBLPJSQ",
+    "title": "Markup vs. Margin: Are You Pricing Wrong?",
+    "article": "articles/article-net-cost-selling-price-markup/index.html",
+    "section": "Markup and margin",
+    "afterParagraph": "Confusing markup with margin can produce a selling price that does not meet the intended commercial return.",
+    "rationale": "Demonstrates the difference between adding a markup and pricing to a target gross margin.",
+    "evidence": "Public video description and player metadata checked 2026-12-10; article paragraph reviewed.",
+    "reviewedOn": "2026-12-10",
+    "videoFormat": "short"
+  },
+  {
+    "videoId": "142tp_HN8bo",
+    "title": "What Does “Too Rushed” Mean? Turn Guest Feedback Into CTQs",
+    "article": "articles/six-sigma-tourism-complaints-data/index.html",
+    "section": "Define the CTQ",
+    "afterParagraph": "Create a charter with business and guest impact, process boundary, defect, CTQ, baseline, goal, scope, team, authority, risk, and timing. Avoid solutions in the problem statement.",
+    "rationale": "Turns “too rushed” feedback into a measurable Critical to Quality requirement.",
+    "evidence": "Public video description and player metadata checked 2026-12-10; article paragraph reviewed.",
+    "reviewedOn": "2026-12-10",
+    "videoFormat": "short"
+  },
+  {
+    "videoId": "NuihJTeicyg",
+    "title": "Stop Checking Vouchers Just Before Departure #QualityAssurance #TourismOps",
+    "article": "articles/tourism-quality-sop-ai-prompts/index.html",
+    "section": "Voucher quality",
+    "afterParagraph": "Example: An attraction voucher error recurs across two products.",
+    "rationale": "Uses the voucher-error example to distinguish process assurance from checking the actual guest vouchers.",
+    "evidence": "Public video description and player metadata checked 2026-12-10; article paragraph reviewed.",
+    "reviewedOn": "2026-12-10",
+    "videoFormat": "short"
+  },
+  {
+    "videoId": "u70nQNJV88E",
+    "title": "I Gave ChatGPT One Hotel Guest Detail… Then Realized My Mistake!",
+    "article": "articles/responsible-ai-governance-hotels/index.html",
+    "section": "Protecting guest data",
+    "afterParagraph": "Prompt 253 applies data minimization: use only information necessary and authorized for the task, excluding unnecessary sensitive or confidential data.",
+    "rationale": "Shows how room, arrival and complaint details can identify a guest even when the name is omitted.",
+    "evidence": "Public video description and player metadata checked 2026-12-10; article paragraph reviewed.",
+    "reviewedOn": "2026-12-10",
+    "videoFormat": "long"
+  },
+  {
+    "videoId": "AcYgpW2qvx8",
+    "title": "Hotel Overbooking Explained: Why Your Confirmed Room Isn't Available! 😱",
+    "article": "articles/hotel-reservations-ai-toolkit/index.html",
+    "section": "Confirmed room inventory",
+    "afterParagraph": "Many reservation tasks move from MEDIUM to HIGH risk because they affect money, inventory, contractual terms or a guest's confirmed stay.",
+    "rationale": "Explains how overbooking affects inventory and a guest’s confirmed stay.",
+    "evidence": "Public video description and player metadata checked 2026-12-10; article paragraph reviewed.",
+    "reviewedOn": "2026-12-10",
+    "videoFormat": "short"
+  },
+  {
+    "videoId": "dLt0GnT_vHw",
+    "title": "Single vs Double vs Twin Hotel Rooms Explained #Shorts",
+    "article": "articles/hotel-reservations-ai-toolkit/index.html",
+    "section": "Room type accuracy",
+    "afterParagraph": "Reservation errors travel downstream. An incorrect room type becomes a Front Office conflict. A missed child occupancy detail can affect bedding and capacity. An unverified airport-transfer note becomes an arrival failure. A corporate inclusion copied from an old booking can become a billing dispute. A vague cancellation explanation can become a complaint.",
+    "rationale": "Clarifies single, double and twin room terms behind the room-type errors described here.",
+    "evidence": "Public video description and player metadata checked 2026-12-10; article paragraph reviewed.",
+    "reviewedOn": "2026-12-10",
+    "videoFormat": "short"
+  },
+  {
+    "videoId": "F1qPmAV4iXE",
+    "title": "Why Do Hotels Ask You to Check Out Before Noon?",
+    "article": "articles/hotel-front-office-ai-toolkit/index.html",
+    "section": "Checkout handover",
+    "afterParagraph": "Checkout can expose unresolved balances, transport timing, luggage requests, late-checkout expectations, open maintenance cases, missing access items and invoice requirements.",
+    "rationale": "Connects checkout timing with housekeeping and the next arriving guest.",
+    "evidence": "Public video description and player metadata checked 2026-12-10; article paragraph reviewed.",
+    "reviewedOn": "2026-12-10",
+    "videoFormat": "short"
+  },
+  {
+    "videoId": "BDp-5H5T-1M",
+    "title": "How Do You Measure a Tour Guide's Performance ?",
+    "article": "articles/article-tour-guide-quality-index/index.html",
+    "section": "Guide quality and KPIs",
+    "afterParagraph": "The framework works in two connected layers. The first layer is the service quality pillar layer: the practical behaviours that make a guide professional in the field. The second layer is the KPI layer: the measurable indicators that help supervisors and companies track performance over time.",
+    "rationale": "Introduces the Tour Guide Quality Index criteria and how observable service behaviours inform its scores.",
+    "evidence": "Public video description and player metadata checked 2026-12-10; article paragraph reviewed.",
+    "reviewedOn": "2026-12-10",
+    "videoFormat": "short"
+  },
+  {
+    "videoId": "2Ar8H2MRiDI",
+    "title": "Don't ignore this number if you want more bookings #tourguide #tourism #hacks",
+    "article": "articles/article-tour-guide-quality-index/index.html",
+    "section": "Guest feedback",
+    "afterParagraph": "Guest feedback is important. A five-star review matters. A complaint matters. A returning customer matters. But these indicators do not always show the full reality of the tour. Sometimes a guide receives a high review because they were friendly, even if timing, safety, or SOP compliance was weak. Sometimes a guide receives a lower review because of traffic, weather, attraction congestion, or late guests, even though they handled the pressure professionally.",
+    "rationale": "Shows how a Customer Satisfaction Score can turn guest feedback into a measurable indicator.",
+    "evidence": "Public video description and player metadata checked 2026-12-10; article paragraph reviewed.",
+    "reviewedOn": "2026-12-10",
+    "videoFormat": "short"
+  },
+  {
+    "videoId": "bGyPeu5IBNI",
+    "title": "Tour Guide Utilization Rate Explained | Are Your Guides Working Efficiently?",
+    "article": "articles/tourism-operations-kpis-control-dashboards/index.html",
+    "section": "Define the measure",
+    "afterParagraph": "For every indicator define purpose, formula, numerator, denominator, inclusions, exclusions, unit, source, owner, refresh, segmentation, target, thresholds, and required action.",
+    "rationale": "Uses guide utilization to illustrate why a KPI needs a clear formula, denominator and operating context.",
+    "evidence": "Public video description and player metadata checked 2026-12-10; article paragraph reviewed.",
+    "reviewedOn": "2026-12-10",
+    "videoFormat": "short"
+  },
+  {
+    "videoId": "cev4hICuZNU",
+    "title": "Why Tourists Stop Listening to Their Guide And How to Fix It ?",
+    "article": "articles/article-tour-guide-storytelling-system/index.html",
+    "section": "Flexible storytelling",
+    "afterParagraph": "A full script can make a new guide feel safe. It can protect quality and ensure important information is not forgotten. But when a guide tries to memorise every sentence, the delivery can become mechanical. Guests can feel that they are listening to an audio recording rather than speaking with a knowledgeable local professional.",
+    "rationale": "Offers practical engagement techniques that support natural, flexible guide delivery.",
+    "evidence": "Public video description and player metadata checked 2026-12-10; article paragraph reviewed.",
+    "reviewedOn": "2026-12-10",
+    "videoFormat": "short"
+  },
+  {
+    "videoId": "V8ERHJPt6qI",
+    "title": "The Conference Ended… But Guests Were Missing",
+    "article": "articles/article-mice-backup-operations-service-recovery-abu-dhabi/index.html",
+    "section": "Unconfirmed delegate status",
+    "afterParagraph": "One delegate cannot be located.",
+    "rationale": "Shows why an unconfirmed departure record must be reconciled before declaring a delegate missing.",
+    "evidence": "Public video description and player metadata checked 2026-12-10; article paragraph reviewed.",
+    "reviewedOn": "2026-12-10",
+    "videoFormat": "long"
+  },
+  {
+    "videoId": "qXwrXKNzowA",
+    "title": "The Speaker Is Late and Nobody Knows Why 😱 #events #eventplanning #fyp",
+    "article": "articles/article-mice-backup-operations-service-recovery-abu-dhabi/index.html",
+    "section": "Speaker delay recovery",
+    "afterParagraph": "A speaker misses a connection.",
+    "rationale": "Demonstrates contingency planning and clear communication when a conference speaker is delayed.",
+    "evidence": "Public video description and player metadata checked 2026-12-10; article paragraph reviewed.",
+    "reviewedOn": "2026-12-10",
+    "videoFormat": "short"
+  },
+  {
+    "videoId": "qqoXpIK7QF8",
+    "title": "300 Guests. One Badge Printer. It Just Died—What’s Your Move?",
+    "article": "articles/article-mice-venue-arrivals-registration-abu-dhabi/index.html",
+    "section": "Badge printer failure",
+    "afterParagraph": "Registration currently has approximately 90 delegates waiting. Security is processing normally, but two badge printers are offline. BLUE 03 and GREEN 02 are due within ten minutes with 84 additional delegates. Manual registration can process approximately 30 guests in that period. We recommend holding GREEN 02 at the hotel for ten minutes and opening the printed-badge station. Decision required by 08:05.",
+    "rationale": "Shows how to keep registration moving while protecting delegate verification and access control.",
+    "evidence": "Public video description and player metadata checked 2026-12-10; article paragraph reviewed.",
+    "reviewedOn": "2026-12-10",
+    "videoFormat": "short"
+  },
+  {
+    "videoId": "Bm5DQbdk2bM",
+    "title": "Why Your Event Needs a Backup Plan Before It's Too Late #EventPlanning",
+    "article": "articles/article-mice-venue-arrivals-registration-abu-dhabi/index.html",
+    "section": "Registration system failure",
+    "afterParagraph": "The registration system stops connecting to the server.",
+    "rationale": "Shows a controlled manual check-in response when the registration system fails.",
+    "evidence": "Public video description and player metadata checked 2026-12-10; article paragraph reviewed.",
+    "reviewedOn": "2026-12-10",
+    "videoFormat": "short"
+  },
+  {
+    "videoId": "QqYFvY6zvK8",
+    "title": "A Flight Was Delayed 2 Hours… What AI Did Next Surprised Us",
+    "article": "articles/article-mice-arrival-waves-zayed-international-airport/index.html",
+    "section": "Delayed flight recovery",
+    "afterParagraph": "The Paris flight is delayed by three hours.",
+    "rationale": "Demonstrates how AI can organize a delayed-flight response while people verify suppliers and approve the plan.",
+    "evidence": "Public video description and player metadata checked 2026-12-10; article paragraph reviewed.",
+    "reviewedOn": "2026-12-10",
+    "videoFormat": "short"
+  },
+  {
+    "videoId": "GZEaA9TAYwM",
+    "title": "20 Tourists Landed… But ALL Their Luggage Was Missing! Can AI Help",
+    "article": "articles/article-mice-arrival-waves-zayed-international-airport/index.html",
+    "section": "Missing baggage",
+    "afterParagraph": "A few minutes later, a passenger from Flight Two reports missing baggage, while Flight Three’s first delegates reach the meeting point.",
+    "rationale": "Covers the baggage follow-up and guest coordination described in this arrival-wave scenario.",
+    "evidence": "Public video description and player metadata checked 2026-12-10; article paragraph reviewed.",
+    "reviewedOn": "2026-12-10",
+    "videoFormat": "short"
+  },
+  {
+    "videoId": "NU3V2Qql1LQ",
+    "title": "How Can Visual Management Catch a Missing Tour Bus",
+    "article": "articles/article-fleet-control-tower-operations-dashboard/index.html",
+    "section": "Visible exceptions",
+    "afterParagraph": "In my experience, the most valuable part of any transport control tower is not the map. It is the exception queue.",
+    "rationale": "Shows how visible vehicle and driver status helps an operations team catch a missing tour bus early.",
+    "evidence": "Public video description and player metadata checked 2026-12-10; article paragraph reviewed.",
+    "reviewedOn": "2026-12-10",
+    "videoFormat": "short"
+  },
+  {
+    "videoId": "f8h1djat2Sk",
+    "title": "Why your tour operations might be failing (OTIF) #operations #tourism #shorts",
+    "article": "articles/tourism-operations-kpis-control-dashboards/index.html",
+    "section": "OTIF performance",
+    "afterParagraph": "Leadership asks for a single on-time-performance number. The dashboard team first separates airport arrivals, hotel departures, tours, and intercity services because the triggers and tolerances differ.",
+    "rationale": "Adds the “in full” measure to on-time performance and reinforces the need for service-specific KPI definitions.",
+    "evidence": "Public video description and player metadata checked 2026-12-10; article paragraph reviewed.",
+    "reviewedOn": "2026-12-10",
+    "videoFormat": "short"
+  },
+  {
+    "videoId": "HvCxSCNJpp0",
+    "title": "Your SOP Looks Perfect  So Why Does Everyone Ignore It",
+    "article": "articles/tourism-sop-training-competency-adoption/index.html",
+    "section": "SOP adoption",
+    "afterParagraph": "Attendance at SOP training does not prove that an employee can perform the work or make the right decision in live service.",
+    "rationale": "Explains why a usable standard, practice and demonstration matter beyond training attendance.",
+    "evidence": "Public video description and player metadata checked 2026-12-10; article paragraph reviewed.",
+    "reviewedOn": "2026-12-10",
+    "videoFormat": "short"
+  },
+  {
+    "videoId": "ZNHR0xFliN0",
+    "title": "Stop! Don't Automate Your DMC Before Doing This!",
+    "article": "articles/map-process-before-writing-sop/index.html",
+    "section": "Improve before automating",
+    "afterParagraph": "Automation makes the wrong path faster and harder to see. Simplify and validate first.",
+    "rationale": "Introduces ECRS as a way to remove, combine, rearrange or simplify work before automating it.",
+    "evidence": "Public video description and player metadata checked 2026-12-10; article paragraph reviewed.",
+    "reviewedOn": "2026-12-10",
+    "videoFormat": "short"
+  },
+  {
+    "videoId": "MxZN_w_SbLI",
+    "title": "Would You Trust AI With 20 Tourists? Watch This First!",
+    "article": "articles/tourism-itinerary-ai-prompts/index.html",
+    "section": "Audit the itinerary",
+    "afterParagraph": "Use a two-stage method. First, create the guest-centred flow and desired experience. Second, complete an operational audit with official hours, reservations, travel-time evidence, accessibility checks and supplier confirmation. Version the itinerary after every material change.",
+    "rationale": "Shows why an AI itinerary still needs checks for availability, capacity and supplier confirmation.",
+    "evidence": "Public video description and player metadata checked 2026-12-10; article paragraph reviewed.",
+    "reviewedOn": "2026-12-10",
+    "videoFormat": "short"
   }
 ]
